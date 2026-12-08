@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.automediaplayer.manager.PlaylistManagerTest" tests="19" skipped="0" failures="0" errors="0" timestamp="2026-11-10T15:09:55.892Z" hostname="塔兰达尔02" time="0.047">
+  <properties/>
+  <testcase name="loopWrapsBackward" classname="com.example.automediaplayer.manager.PlaylistManagerTest" time="0.019"/>
+  <testcase name="loopWrapsForward" classname="com.example.automediaplayer.manager.PlaylistManagerTest" time="0.0"/>
+  <testcase name="emptyListIsSafeInAllModes" classname="com.example.automediaplayer.manager.PlaylistManagerTest" time="0.001"/>
+  <testcase name="shufflePreservesSongAndContents" classname="com.example.automediaplayer.manager.PlaylistManagerTest" time="0.004"/>
+  <testcase name="switchingBackToOrderRestoresOrdering" classname="com.example.automediaplayer.manager.PlaylistManagerTest" time="0.001"/>
+  <testcase name="invalidIdHasNoSelection" classname="com.example.automediaplayer.manager.PlaylistManagerTest" time="0.0"/>
+  <testcase name="initializesValidId" classname="com.example.automediaplayer.manager.PlaylistManagerTest" time="0.0"/>
+  <testcase name="shufflePreviousReturnsActualHistory" classname="com.example.automediaplayer.manager.PlaylistManagerTest" time="0.001"/>
+  <testcase name="singleSongShuffleIsSafe" classname="com.example.automediaplayer.manager.PlaylistManagerTest" time="0.0"/>
+  <testcase name="modeCycleChangesAllThreeModes" classname="com.example.automediaplayer.manager.PlaylistManagerTest" time="0.001"/>
+  <testcase name="defensiveCopyPreventsExternalMutation" classname="com.example.automediaplayer.manager.PlaylistManagerTest" time="0.0"/>
+  <testcase name="moveToPositionRejectsInvalidWithoutMutation" classname="com.example.automediaplayer.manager.PlaylistManagerTest" time="0.0"/>
+  <testcase name="shuffleContinuesAfterRound" classname="com.example.automediaplayer.manager.PlaylistManagerTest" time="0.001"/>
+  <testcase name="shuffleDoesNotRepeatWithinOneRound" classname="com.example.automediaplayer.manager.PlaylistManagerTest" time="0.011"/>
+  <testcase name="moveToPositionSelectsValid" classname="com.example.automediaplayer.manager.PlaylistManagerTest" time="0.0"/>
+  <testcase name="initializesFirstSongWithoutId" classname="com.example.automediaplayer.manager.PlaylistManagerTest" time="0.001"/>
+  <testcase name="defaultModeIsOrder" classname="com.example.automediaplayer.manager.PlaylistManagerTest" time="0.0"/>
+  <testcase name="orderPreviousClampsAtStart" classname="com.example.automediaplayer.manager.PlaylistManagerTest" time="0.003"/>
+  <testcase name="orderStopsAtEnd" classname="com.example.automediaplayer.manager.PlaylistManagerTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

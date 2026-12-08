@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.example.automediaplayer/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.example.automediaplayer/.ui.MainActivity
+TotalTime: 3655
+WaitTime: 3658
+Complete

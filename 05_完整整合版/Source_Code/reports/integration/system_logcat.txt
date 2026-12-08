@@ -1,0 +1,317 @@
+--------- beginning of main
+11-10 14:52:32.110  5363  5363 I LocalMusic: saved id=1000000019 progress=74099 mode=ORDER playing=true
+11-10 14:52:33.030  5363  5363 I LocalMusic: prepare id=1000000020 title=02_City_Lights auto=true
+11-10 14:52:34.065  5363  5363 I LocalMusic: saved id=1000000020 progress=791 mode=ORDER playing=true
+11-10 14:52:37.152  5363  5363 I LocalMusic: saved id=1000000020 progress=3877 mode=ORDER playing=true
+11-10 14:52:42.169  5363  5363 I LocalMusic: saved id=1000000020 progress=8894 mode=ORDER playing=true
+11-10 14:52:47.186  5363  5363 I LocalMusic: saved id=1000000020 progress=13912 mode=ORDER playing=true
+11-10 14:52:52.204  5363  5363 I LocalMusic: saved id=1000000020 progress=18929 mode=ORDER playing=true
+11-10 14:52:57.230  5363  5363 I LocalMusic: saved id=1000000020 progress=23955 mode=ORDER playing=true
+11-10 14:53:02.257  5363  5363 I LocalMusic: saved id=1000000020 progress=28983 mode=ORDER playing=true
+11-10 14:53:07.282  5363  5363 I LocalMusic: saved id=1000000020 progress=34007 mode=ORDER playing=true
+11-10 14:53:12.298  5363  5363 I LocalMusic: saved id=1000000020 progress=39023 mode=ORDER playing=true
+11-10 14:53:17.320  5363  5363 I LocalMusic: saved id=1000000020 progress=44045 mode=ORDER playing=true
+11-10 14:53:19.902  5363  5363 I LocalMusic: focus TRANSIENT resume=true
+11-10 14:53:19.940  5833  5833 I FocusScenario: request=2 result=1
+11-10 14:53:20.905  5363  5363 I LocalMusic: saved id=1000000020 progress=46614 mode=ORDER playing=true
+11-10 14:53:20.925  5363  5363 I LocalMusic: focus GAIN playing=true
+11-10 14:53:22.349  5363  5363 I LocalMusic: saved id=1000000020 progress=48063 mode=ORDER playing=true
+11-10 14:53:27.371  5363  5363 I LocalMusic: saved id=1000000020 progress=53084 mode=ORDER playing=true
+11-10 14:53:32.392  5363  5363 I LocalMusic: saved id=1000000020 progress=58107 mode=ORDER playing=true
+11-10 14:56:11.949  6419  6419 I LocalMusic: 正在扫描音乐库
+11-10 14:56:12.091  6419  6419 I LocalMusic: prepare id=1000000020 title=02_City_Lights auto=true
+11-10 14:56:12.091  6419  6419 I LocalMusic: restored id=1000000020 progress=58106 mode=ORDER
+11-10 14:56:12.092  6419  6419 I LocalMusic: 已找到 3 首本地音乐
+11-10 14:56:12.138  6419  6419 I LocalMusic: prepare id=1000000019 title=01_Morning_Drive auto=true
+11-10 14:56:12.573  6419  6419 I LocalMusic: prepare id=1000000021 title=03_Coastal_Road auto=true
+11-10 14:56:12.675  6419  6419 I LocalMusic: prepare id=1000000019 title=01_Morning_Drive auto=true
+11-10 14:56:12.763  6419  6419 I LocalMusic: prepare id=1000000021 title=03_Coastal_Road auto=true
+11-10 14:56:12.953  6419  6419 I LocalMusic: prepare id=1000000020 title=02_City_Lights auto=true
+11-10 14:56:13.040  6419  6419 I LocalMusic: prepare id=1000000021 title=03_Coastal_Road auto=true
+11-10 14:57:19.831  6598  6598 I LocalMusic: 正在扫描音乐库
+11-10 14:57:20.533  6598  6598 I LocalMusic: prepare id=1000000020 title=02_City_Lights auto=true
+11-10 14:57:20.533  6598  6598 I LocalMusic: restored id=1000000020 progress=58106 mode=ORDER
+11-10 14:57:20.533  6598  6598 I LocalMusic: 已找到 3 首本地音乐
+11-10 14:57:20.652  6598  6598 I LocalMusic: 正在扫描音乐库
+11-10 14:57:20.764  6598  6598 I LocalMusic: 已找到 3 首本地音乐
+11-10 14:57:21.666  6598  6598 I LocalMusic: saved id=1000000020 progress=59583 mode=ORDER playing=true
+11-10 14:57:25.487  6598  6598 I LocalMusic: saved id=1000000020 progress=63404 mode=ORDER playing=true
+11-10 14:57:30.511  6598  6598 I LocalMusic: saved id=1000000020 progress=68428 mode=ORDER playing=true
+11-10 14:57:35.540  6598  6598 I LocalMusic: saved id=1000000020 progress=73457 mode=ORDER playing=true
+11-10 14:57:40.559  6598  6598 I LocalMusic: saved id=1000000020 progress=78476 mode=ORDER playing=true
+11-10 14:57:42.107  6598  6598 I LocalMusic: prepare id=1000000021 title=03_Coastal_Road auto=true
+11-10 14:57:43.134  6598  6598 I LocalMusic: saved id=1000000021 progress=767 mode=ORDER playing=true
+11-10 14:57:45.582  6598  6598 I LocalMusic: saved id=1000000021 progress=3216 mode=ORDER playing=true
+11-10 14:57:50.607  6598  6598 I LocalMusic: saved id=1000000021 progress=8240 mode=ORDER playing=true
+11-10 14:57:55.631  6598  6598 I LocalMusic: saved id=1000000021 progress=13264 mode=ORDER playing=true
+11-10 14:58:00.653  6598  6598 I LocalMusic: saved id=1000000021 progress=18286 mode=ORDER playing=true
+11-10 14:58:05.678  6598  6598 I LocalMusic: saved id=1000000021 progress=23311 mode=ORDER playing=true
+11-10 14:58:10.700  6598  6598 I LocalMusic: saved id=1000000021 progress=28334 mode=ORDER playing=true
+11-10 14:58:15.729  6598  6598 I LocalMusic: saved id=1000000021 progress=33362 mode=ORDER playing=true
+11-10 14:58:20.752  6598  6598 I LocalMusic: saved id=1000000021 progress=38385 mode=ORDER playing=true
+11-10 14:58:25.780  6598  6598 I LocalMusic: saved id=1000000021 progress=43413 mode=ORDER playing=true
+11-10 14:58:30.804  6598  6598 I LocalMusic: saved id=1000000021 progress=48437 mode=ORDER playing=true
+11-10 14:58:35.826  6598  6598 I LocalMusic: saved id=1000000021 progress=53460 mode=ORDER playing=true
+11-10 14:58:40.851  6598  6598 I LocalMusic: saved id=1000000021 progress=58485 mode=ORDER playing=true
+11-10 14:58:45.871  6598  6598 I LocalMusic: saved id=1000000021 progress=63505 mode=ORDER playing=true
+11-10 14:58:50.895  6598  6598 I LocalMusic: saved id=1000000021 progress=68528 mode=ORDER playing=true
+11-10 14:58:55.921  6598  6598 I LocalMusic: saved id=1000000021 progress=73554 mode=ORDER playing=true
+11-10 14:59:00.941  6598  6598 I LocalMusic: saved id=1000000021 progress=78573 mode=ORDER playing=true
+11-10 14:59:05.964  6598  6598 I LocalMusic: saved id=1000000021 progress=83597 mode=ORDER playing=true
+11-10 14:59:10.316  6598  6598 I LocalMusic: 正在扫描音乐库
+11-10 14:59:10.323  6598  6598 I LocalMusic: 已找到 3 首本地音乐
+11-10 14:59:10.983  6598  6598 I LocalMusic: saved id=1000000021 progress=88617 mode=ORDER playing=true
+11-10 14:59:11.520  6598  6598 I LocalMusic: prepare id=1000000020 title=02_City_Lights auto=true
+11-10 14:59:12.542  6598  6598 I LocalMusic: saved id=1000000020 progress=776 mode=ORDER playing=true
+11-10 14:59:14.213  6598  6598 I LocalMusic: prepare id=1000000021 title=03_Coastal_Road auto=true
+11-10 14:59:15.067  6598  6598 I LocalMusic: prepare id=1000000020 title=02_City_Lights auto=true
+11-10 14:59:16.016  6598  6598 I LocalMusic: saved id=1000000020 progress=672 mode=ORDER playing=true
+11-10 14:59:16.089  6598  6598 I LocalMusic: saved id=1000000020 progress=747 mode=ORDER playing=true
+11-10 14:59:21.051  6598  6598 I LocalMusic: saved id=1000000020 progress=5687 mode=LOOP playing=true
+11-10 14:59:21.201  6598  6598 I LocalMusic: saved id=1000000020 progress=5837 mode=LOOP playing=true
+11-10 14:59:23.321  6598  6598 I LocalMusic: saved id=1000000020 progress=28928 mode=LOOP playing=true
+11-10 14:59:25.672  7012  7012 I LocalMusic: 正在扫描音乐库
+11-10 14:59:25.975  7012  7012 I LocalMusic: prepare id=1000000020 title=02_City_Lights auto=true
+11-10 14:59:25.975  7012  7012 I LocalMusic: restored id=1000000020 progress=28927 mode=LOOP
+11-10 14:59:25.977  7012  7012 I LocalMusic: 已找到 3 首本地音乐
+11-10 14:59:26.106  7012  7012 I LocalMusic: 正在扫描音乐库
+11-10 14:59:26.128  7012  7012 I LocalMusic: 已找到 3 首本地音乐
+11-10 14:59:27.102  7012  7012 I LocalMusic: saved id=1000000020 progress=30462 mode=LOOP playing=true
+11-10 14:59:28.226  5833  5833 I FocusScenario: request=2 result=1
+11-10 14:59:28.246  7012  7012 I LocalMusic: focus TRANSIENT resume=true
+11-10 14:59:29.247  7012  7012 I LocalMusic: saved id=1000000020 progress=31596 mode=LOOP playing=true
+11-10 14:59:29.413  7012  7012 I LocalMusic: focus GAIN playing=true
+11-10 14:59:30.806  7012  7012 I LocalMusic: saved id=1000000020 progress=33010 mode=LOOP playing=true
+11-10 14:59:33.000  5833  5833 I FocusScenario: request=3 result=1
+11-10 14:59:33.009  7012  7012 I LocalMusic: focus TRANSIENT resume=true
+11-10 14:59:34.010  7012  7012 I LocalMusic: saved id=1000000020 progress=35202 mode=LOOP playing=true
+11-10 14:59:34.230  7012  7012 I LocalMusic: focus GAIN playing=true
+11-10 14:59:35.824  7012  7012 I LocalMusic: saved id=1000000020 progress=36828 mode=LOOP playing=true
+11-10 14:59:37.836  5833  5833 I FocusScenario: request=1 result=1
+11-10 14:59:37.870  7012  7012 I LocalMusic: focus LOSS manual resume required
+11-10 14:59:38.870  7012  7012 I LocalMusic: saved id=1000000020 progress=38846 mode=LOOP playing=false
+11-10 14:59:43.150  7012  7012 I LocalMusic: saved id=1000000020 progress=39845 mode=LOOP playing=true
+11-10 14:59:45.670  7012  7012 I LocalMusic: 正在扫描音乐库
+11-10 14:59:45.727  7012  7012 I LocalMusic: 已找到 3 首本地音乐
+11-10 14:59:45.861  7012  7012 I LocalMusic: saved id=1000000020 progress=42556 mode=LOOP playing=true
+11-10 14:59:50.885  7012  7012 I LocalMusic: saved id=1000000020 progress=47580 mode=LOOP playing=true
+11-10 14:59:55.902  7012  7012 I LocalMusic: saved id=1000000020 progress=52597 mode=LOOP playing=true
+11-10 15:00:00.923  7012  7012 I LocalMusic: saved id=1000000020 progress=57617 mode=LOOP playing=true
+11-10 15:00:08.990  7012  7012 I LocalMusic: saved id=1000000020 progress=62838 mode=LOOP playing=true
+11-10 15:00:15.246  7012  7012 I LocalMusic: saved id=1000000020 progress=63558 mode=LOOP playing=true
+11-10 15:00:20.737  7012  7012 I LocalMusic: saved id=1000000020 progress=65201 mode=LOOP playing=true
+11-10 15:00:26.793  7012  7012 I LocalMusic: saved id=1000000020 progress=67620 mode=LOOP playing=true
+11-10 15:00:32.308  7012  7012 I LocalMusic: saved id=1000000020 progress=70283 mode=LOOP playing=true
+11-10 15:00:38.084  7012  7012 I LocalMusic: saved id=1000000020 progress=71481 mode=LOOP playing=true
+11-10 15:00:43.549  7012  7012 I LocalMusic: saved id=1000000020 progress=73768 mode=LOOP playing=true
+11-10 15:00:48.884  7012  7012 I LocalMusic: saved id=1000000020 progress=75435 mode=LOOP playing=true
+11-10 15:00:54.203  7012  7012 I LocalMusic: saved id=1000000020 progress=78342 mode=LOOP playing=true
+11-10 15:01:03.904  7012  7012 I LocalMusic: saved id=1000000020 progress=78894 mode=LOOP playing=true
+11-10 15:01:08.923  7012  7012 I LocalMusic: saved id=1000000020 progress=79086 mode=LOOP playing=true
+11-10 15:01:14.725  7012  7012 I LocalMusic: saved id=1000000020 progress=79878 mode=LOOP playing=true
+11-10 15:01:19.653  7012  7012 I LocalMusic: prepare id=1000000021 title=03_Coastal_Road auto=true
+11-10 15:01:22.181  7012  7012 I LocalMusic: saved id=1000000021 progress=0 mode=LOOP playing=true
+11-10 15:01:25.396  7012  7012 I LocalMusic: saved id=1000000021 progress=792 mode=LOOP playing=true
+11-10 15:01:30.519  7012  7012 I LocalMusic: saved id=1000000021 progress=2196 mode=LOOP playing=true
+11-10 15:01:45.695  7533  7533 I LocalMusic: 正在扫描音乐库
+11-10 15:01:48.945  7533  7533 I LocalMusic: prepare id=1000000021 title=03_Coastal_Road auto=true
+11-10 15:01:48.945  7533  7533 I LocalMusic: restored id=1000000021 progress=792 mode=LOOP
+11-10 15:01:48.945  7533  7533 I LocalMusic: 已找到 3 首本地音乐
+11-10 15:01:49.825  7533  7533 I LocalMusic: 正在扫描音乐库
+11-10 15:01:50.009  7533  7533 I LocalMusic: 已找到 3 首本地音乐
+11-10 15:01:50.995  7533  7533 I LocalMusic: saved id=1000000021 progress=792 mode=LOOP playing=true
+11-10 15:01:53.683  7533  7533 I LocalMusic: saved id=1000000021 progress=2732 mode=LOOP playing=true
+11-10 15:01:53.957  7533  7533 I LocalMusic: saved id=1000000021 progress=3005 mode=LOOP playing=true
+11-10 15:01:54.240  7533  7533 I LocalMusic: prepare id=1000000023 title=01_Morning_Drive auto=true
+11-10 15:01:55.638  7533  7533 I LocalMusic: saved id=1000000023 progress=222 mode=LOOP playing=true
+11-10 15:01:55.904  7533  7533 I LocalMusic: prepare id=1000000021 title=03_Coastal_Road auto=true
+11-10 15:01:57.036  7533  7533 I LocalMusic: saved id=1000000021 progress=388 mode=LOOP playing=true
+11-10 15:01:59.304  7533  7533 I LocalMusic: saved id=1000000021 progress=1756 mode=LOOP playing=true
+11-10 15:02:04.578  7533  7533 I LocalMusic: saved id=1000000021 progress=31916 mode=LOOP playing=true
+11-10 15:02:04.885  7533  7533 I LocalMusic: saved id=1000000021 progress=32223 mode=LOOP playing=true
+11-10 15:02:08.649  7750  7750 I LocalMusic: 正在扫描音乐库
+11-10 15:02:11.231  7750  7750 I LocalMusic: prepare id=1000000021 title=03_Coastal_Road auto=true
+11-10 15:02:11.231  7750  7750 I LocalMusic: restored id=1000000021 progress=32215 mode=LOOP
+11-10 15:02:11.232  7750  7750 I LocalMusic: 已找到 3 首本地音乐
+11-10 15:02:11.602  7750  7750 I LocalMusic: 正在扫描音乐库
+11-10 15:02:11.659  7750  7750 I LocalMusic: 已找到 3 首本地音乐
+11-10 15:02:12.681  7750  7750 I LocalMusic: saved id=1000000021 progress=33740 mode=LOOP playing=true
+11-10 15:02:13.193  7831  7831 I FocusScenario: request=2 result=1
+11-10 15:02:13.194  7750  7750 I LocalMusic: focus TRANSIENT resume=true
+11-10 15:02:14.214  7750  7750 I LocalMusic: saved id=1000000021 progress=34225 mode=LOOP playing=true
+11-10 15:02:15.143  7750  7750 I LocalMusic: focus GAIN playing=true
+11-10 15:02:16.498  7750  7750 I LocalMusic: saved id=1000000021 progress=34979 mode=LOOP playing=true
+11-10 15:02:19.201  7831  7831 I FocusScenario: request=3 result=1
+11-10 15:02:19.597  7750  7750 I LocalMusic: saved id=1000000021 progress=37509 mode=LOOP playing=true
+11-10 15:02:21.850  7750  7750 I LocalMusic: saved id=1000000021 progress=39478 mode=LOOP playing=true
+11-10 15:02:25.387  7831  7831 I FocusScenario: request=1 result=1
+11-10 15:02:25.829  7750  7750 I LocalMusic: saved id=1000000021 progress=42515 mode=LOOP playing=true
+11-10 15:02:25.927  7750  7750 I LocalMusic: focus LOSS manual resume required
+11-10 15:02:27.145  7750  7750 I LocalMusic: saved id=1000000021 progress=42559 mode=LOOP playing=false
+11-10 15:02:30.878  7750  7750 I LocalMusic: saved id=1000000021 progress=42560 mode=LOOP playing=true
+11-10 15:02:32.180  7750  7750 I LocalMusic: saved id=1000000021 progress=42560 mode=LOOP playing=true
+11-10 15:02:33.788  7750  7750 I LocalMusic: 正在扫描音乐库
+11-10 15:02:34.258  7750  7750 I LocalMusic: 已找到 3 首本地音乐
+11-10 15:02:37.510  7750  7750 I LocalMusic: saved id=1000000021 progress=47482 mode=LOOP playing=true
+11-10 15:02:42.562  7750  7750 I LocalMusic: saved id=1000000021 progress=50994 mode=LOOP playing=true
+11-10 15:02:47.619  7750  7750 I LocalMusic: saved id=1000000021 progress=54414 mode=LOOP playing=true
+11-10 15:02:52.670  7750  7750 I LocalMusic: saved id=1000000021 progress=57922 mode=LOOP playing=true
+11-10 15:02:57.740  7750  7750 I LocalMusic: saved id=1000000021 progress=61849 mode=LOOP playing=true
+11-10 15:03:03.537  7750  7750 I LocalMusic: saved id=1000000021 progress=66834 mode=LOOP playing=true
+11-10 15:03:08.590  7750  7750 I LocalMusic: saved id=1000000021 progress=70763 mode=LOOP playing=true
+11-10 15:03:13.631  7750  7750 I LocalMusic: saved id=1000000021 progress=75804 mode=LOOP playing=true
+11-10 15:03:18.689  7750  7750 I LocalMusic: saved id=1000000021 progress=80861 mode=LOOP playing=true
+11-10 15:03:23.727  7750  7750 I LocalMusic: saved id=1000000021 progress=85900 mode=LOOP playing=true
+11-10 15:03:28.754  7750  7750 I LocalMusic: prepare id=1000000023 title=01_Morning_Drive auto=true
+11-10 15:03:31.558  7750  7750 I LocalMusic: saved id=1000000023 progress=54 mode=LOOP playing=true
+11-10 15:03:34.189  7750  7750 I LocalMusic: saved id=1000000023 progress=1228 mode=LOOP playing=true
+11-10 15:03:39.949  7750  7750 I LocalMusic: saved id=1000000023 progress=3340 mode=LOOP playing=true
+11-10 15:03:45.679  7750  7750 I LocalMusic: saved id=1000000023 progress=7876 mode=LOOP playing=true
+11-10 15:03:51.040  7750  7750 I LocalMusic: saved id=1000000023 progress=10588 mode=LOOP playing=true
+11-10 15:03:56.149  7750  7750 I LocalMusic: saved id=1000000023 progress=15796 mode=LOOP playing=true
+11-10 15:04:01.379  7750  7750 I LocalMusic: saved id=1000000023 progress=21268 mode=LOOP playing=true
+11-10 15:04:06.449  7750  7750 I LocalMusic: saved id=1000000023 progress=2071 mode=LOOP playing=true
+11-10 15:04:11.500  7750  7750 I LocalMusic: saved id=1000000023 progress=6093 mode=LOOP playing=true
+11-10 15:04:16.552  7750  7750 I LocalMusic: saved id=1000000023 progress=9572 mode=LOOP playing=true
+11-10 15:04:21.611  7750  7750 I LocalMusic: saved id=1000000023 progress=13059 mode=LOOP playing=true
+11-10 15:04:26.673  7750  7750 I LocalMusic: saved id=1000000023 progress=16722 mode=LOOP playing=true
+11-10 15:04:31.737  7750  7750 I LocalMusic: saved id=1000000023 progress=20393 mode=LOOP playing=true
+11-10 15:04:36.804  7750  7750 I LocalMusic: saved id=1000000023 progress=23873 mode=LOOP playing=true
+11-10 15:04:41.864  7750  7750 I LocalMusic: saved id=1000000023 progress=28202 mode=LOOP playing=true
+11-10 15:04:46.943  7750  7750 I LocalMusic: saved id=1000000023 progress=33281 mode=LOOP playing=true
+11-10 15:04:52.014  7750  7750 I LocalMusic: saved id=1000000023 progress=38354 mode=LOOP playing=true
+11-10 15:04:57.087  7750  7750 I LocalMusic: saved id=1000000023 progress=43428 mode=LOOP playing=true
+11-10 15:05:02.153  7750  7750 I LocalMusic: saved id=1000000023 progress=48493 mode=LOOP playing=true
+11-10 15:05:07.207  7750  7750 I LocalMusic: saved id=1000000023 progress=53545 mode=LOOP playing=true
+11-10 15:05:12.277  7750  7750 I LocalMusic: saved id=1000000023 progress=58618 mode=LOOP playing=true
+11-10 15:05:17.353  7750  7750 I LocalMusic: saved id=1000000023 progress=63693 mode=LOOP playing=true
+11-10 15:05:22.569  7750  7750 I LocalMusic: saved id=1000000023 progress=68909 mode=LOOP playing=true
+11-10 15:05:23.159  7750  7750 I LocalMusic: 正在扫描音乐库
+11-10 15:05:23.448  7750  7750 I LocalMusic: 已找到 3 首本地音乐
+11-10 15:05:23.917  7831  7831 I FocusScenario: request=3 result=1
+11-10 15:05:24.464  7750  7750 I LocalMusic: saved id=1000000023 progress=70802 mode=LOOP playing=true
+11-10 15:05:27.888  7750  7750 I LocalMusic: saved id=1000000023 progress=74229 mode=LOOP playing=true
+11-10 15:05:28.689  7750  7750 I LocalMusic: prepare id=1000000020 title=02_City_Lights auto=true
+11-10 15:05:29.725  7750  7750 I LocalMusic: saved id=1000000020 progress=854 mode=LOOP playing=true
+11-10 15:05:32.938  7750  7750 I LocalMusic: saved id=1000000020 progress=4067 mode=LOOP playing=true
+11-10 15:05:38.000  7750  7750 I LocalMusic: saved id=1000000020 progress=9129 mode=LOOP playing=true
+11-10 15:05:43.044  7750  7750 I LocalMusic: saved id=1000000020 progress=14173 mode=LOOP playing=true
+11-10 15:05:48.260  7750  7750 I LocalMusic: saved id=1000000020 progress=19389 mode=LOOP playing=true
+11-10 15:05:53.309  7750  7750 I LocalMusic: saved id=1000000020 progress=24437 mode=LOOP playing=true
+11-10 15:05:58.370  7750  7750 I LocalMusic: saved id=1000000020 progress=29497 mode=LOOP playing=true
+11-10 15:06:03.580  7750  7750 I LocalMusic: saved id=1000000020 progress=34708 mode=LOOP playing=true
+11-10 15:06:08.616  7750  7750 I LocalMusic: saved id=1000000020 progress=39745 mode=LOOP playing=true
+11-10 15:06:13.670  7750  7750 I LocalMusic: saved id=1000000020 progress=44799 mode=LOOP playing=true
+11-10 15:06:18.929  7750  7750 I LocalMusic: saved id=1000000020 progress=50058 mode=LOOP playing=true
+11-10 15:06:19.216  7750  7750 I LocalMusic: 正在扫描音乐库
+11-10 15:06:19.241  7750  7750 I LocalMusic: 已找到 3 首本地音乐
+11-10 15:06:20.524  7750  7750 I LocalMusic: prepare id=1000000023 title=01_Morning_Drive auto=true
+11-10 15:06:21.561  7750  7750 I LocalMusic: saved id=1000000023 progress=859 mode=LOOP playing=true
+11-10 15:06:23.423  7750  7750 I LocalMusic: prepare id=1000000020 title=02_City_Lights auto=true
+11-10 15:06:24.073  7750  7750 I LocalMusic: saved id=1000000020 progress=41 mode=LOOP playing=true
+11-10 15:06:24.278  7750  7750 I LocalMusic: prepare id=1000000023 title=01_Morning_Drive auto=true
+11-10 15:06:25.309  7750  7750 I LocalMusic: saved id=1000000023 progress=310 mode=LOOP playing=true
+11-10 15:06:29.455  7750  7750 I LocalMusic: saved id=1000000023 progress=4458 mode=LOOP playing=true
+11-10 15:06:31.505  7750  7750 I LocalMusic: saved id=1000000023 progress=25703 mode=LOOP playing=true
+11-10 15:06:36.402  8586  8586 I LocalMusic: 正在扫描音乐库
+11-10 15:06:47.797  7831  7831 I FocusScenario: request=2 result=1
+11-10 15:06:57.941  8865  8865 I LocalMusic: 正在扫描音乐库
+11-10 15:06:58.306  8865  8865 I LocalMusic: prepare id=1000000023 title=01_Morning_Drive auto=true
+11-10 15:06:58.306  8865  8865 I LocalMusic: restored id=1000000023 progress=25703 mode=LOOP
+11-10 15:06:58.307  8865  8865 I LocalMusic: 已找到 3 首本地音乐
+11-10 15:06:58.655  8865  8865 I LocalMusic: 正在扫描音乐库
+11-10 15:06:58.746  7831  7831 I FocusScenario: request=3 result=1
+11-10 15:06:59.003  8865  8865 I LocalMusic: 已找到 3 首本地音乐
+11-10 15:07:00.268  8865  8865 I LocalMusic: saved id=1000000023 progress=26170 mode=LOOP playing=true
+11-10 15:07:03.299  8865  8865 I LocalMusic: saved id=1000000023 progress=28083 mode=LOOP playing=true
+11-10 15:07:07.342  7831  7831 I FocusScenario: request=1 result=1
+11-10 15:07:07.785  8865  8865 I LocalMusic: saved id=1000000023 progress=29848 mode=LOOP playing=true
+11-10 15:07:08.611  8865  8865 I LocalMusic: saved id=1000000023 progress=30676 mode=LOOP playing=true
+11-10 15:07:13.311  8865  8865 I LocalMusic: saved id=1000000023 progress=30442 mode=LOOP playing=true
+11-10 15:07:13.847  8865  8865 I LocalMusic: saved id=1000000023 progress=30906 mode=LOOP playing=true
+11-10 15:07:16.784  8865  8865 I LocalMusic: 正在扫描音乐库
+11-10 15:07:16.891  8865  8865 I LocalMusic: 已找到 3 首本地音乐
+11-10 15:07:19.610  8865  8865 I LocalMusic: saved id=1000000023 progress=34913 mode=LOOP playing=true
+11-10 15:07:24.668  8865  8865 I LocalMusic: saved id=1000000023 progress=38346 mode=LOOP playing=true
+11-10 15:07:29.727  8865  8865 I LocalMusic: saved id=1000000023 progress=41758 mode=LOOP playing=true
+11-10 15:07:34.799  8865  8865 I LocalMusic: saved id=1000000023 progress=45207 mode=LOOP playing=true
+11-10 15:07:39.924  8865  8865 I LocalMusic: saved id=1000000023 progress=48954 mode=LOOP playing=true
+11-10 15:07:45.317  8865  8865 I LocalMusic: saved id=1000000023 progress=54250 mode=LOOP playing=true
+11-10 15:07:50.376  8865  8865 I LocalMusic: saved id=1000000023 progress=59308 mode=LOOP playing=true
+11-10 15:07:55.431  8865  8865 I LocalMusic: saved id=1000000023 progress=64363 mode=LOOP playing=true
+11-10 15:08:00.491  8865  8865 I LocalMusic: saved id=1000000023 progress=69425 mode=LOOP playing=true
+11-10 15:08:05.577  8865  8865 I LocalMusic: saved id=1000000023 progress=74511 mode=LOOP playing=true
+11-10 15:08:06.117  8865  8865 I LocalMusic: prepare id=1000000020 title=02_City_Lights auto=true
+11-10 15:08:07.176  8865  8865 I LocalMusic: saved id=1000000020 progress=482 mode=LOOP playing=true
+11-10 15:08:10.784  8865  8865 I LocalMusic: saved id=1000000020 progress=4090 mode=LOOP playing=true
+11-10 15:08:15.828  8865  8865 I LocalMusic: saved id=1000000020 progress=9135 mode=LOOP playing=true
+11-10 15:08:20.856  8865  8865 I LocalMusic: saved id=1000000020 progress=14162 mode=LOOP playing=true
+11-10 15:08:25.957  8865  8865 I LocalMusic: saved id=1000000020 progress=19263 mode=LOOP playing=true
+11-10 15:08:31.002  8865  8865 I LocalMusic: saved id=1000000020 progress=24308 mode=LOOP playing=true
+11-10 15:08:36.058  8865  8865 I LocalMusic: saved id=1000000020 progress=29365 mode=LOOP playing=true
+11-10 15:08:41.114  8865  8865 I LocalMusic: saved id=1000000020 progress=34421 mode=LOOP playing=true
+11-10 15:08:46.185  8865  8865 I LocalMusic: saved id=1000000020 progress=39491 mode=LOOP playing=true
+11-10 15:08:51.225  8865  8865 I LocalMusic: saved id=1000000020 progress=44532 mode=LOOP playing=true
+11-10 15:08:56.269  8865  8865 I LocalMusic: saved id=1000000020 progress=49575 mode=LOOP playing=true
+11-10 15:09:01.337  8865  8865 I LocalMusic: saved id=1000000020 progress=54643 mode=LOOP playing=true
+11-10 15:09:01.945  8865  8865 I LocalMusic: prepare id=1000000021 title=03_Coastal_Road auto=true
+11-10 15:09:03.023  8865  8865 I LocalMusic: saved id=1000000021 progress=665 mode=LOOP playing=true
+11-10 15:09:06.427  8865  8865 I LocalMusic: saved id=1000000021 progress=4070 mode=LOOP playing=true
+11-10 15:09:11.634  8865  8865 I LocalMusic: saved id=1000000021 progress=9277 mode=LOOP playing=true
+11-10 15:09:16.681  8865  8865 I LocalMusic: saved id=1000000021 progress=14324 mode=LOOP playing=true
+11-10 15:09:21.731  8865  8865 I LocalMusic: saved id=1000000021 progress=19374 mode=LOOP playing=true
+11-10 15:09:26.785  8865  8865 I LocalMusic: saved id=1000000021 progress=24427 mode=LOOP playing=true
+11-10 15:09:33.081  8865  8865 I LocalMusic: saved id=1000000021 progress=30725 mode=LOOP playing=true
+11-10 15:09:39.491  8865  8865 I LocalMusic: saved id=1000000021 progress=37134 mode=LOOP playing=true
+11-10 15:09:44.749  8865  8865 I LocalMusic: saved id=1000000021 progress=42216 mode=LOOP playing=true
+11-10 15:09:50.504  8865  8865 I LocalMusic: saved id=1000000021 progress=42624 mode=LOOP playing=true
+11-10 15:09:56.731  8865  8865 I LocalMusic: saved id=1000000021 progress=45168 mode=LOOP playing=true
+11-10 15:10:02.182  8865  8865 I LocalMusic: saved id=1000000021 progress=47280 mode=LOOP playing=true
+11-10 15:10:07.850  8865  8865 I LocalMusic: saved id=1000000021 progress=49608 mode=LOOP playing=true
+11-10 15:10:13.983  8865  8865 I LocalMusic: saved id=1000000021 progress=52128 mode=LOOP playing=true
+11-10 15:10:19.724  8865  8865 I LocalMusic: saved id=1000000021 progress=54552 mode=LOOP playing=true
+11-10 15:10:25.215  8865  8865 I LocalMusic: saved id=1000000021 progress=58152 mode=LOOP playing=true
+11-10 15:10:30.635  8865  8865 I LocalMusic: saved id=1000000021 progress=62544 mode=LOOP playing=true
+11-10 15:10:35.666  8865  8865 I LocalMusic: saved id=1000000021 progress=67704 mode=LOOP playing=true
+11-10 15:10:40.774  8865  8865 I LocalMusic: saved id=1000000021 progress=73322 mode=LOOP playing=true
+11-10 15:10:45.858  8865  8865 I LocalMusic: saved id=1000000021 progress=4456 mode=LOOP playing=true
+11-10 15:10:50.892  8865  8865 I LocalMusic: saved id=1000000021 progress=8025 mode=LOOP playing=true
+11-10 15:10:58.344 10400 10400 I LocalMusic: 正在扫描音乐库
+11-10 15:10:58.713 10400 10400 I LocalMusic: restored id=1000000021 progress=8025 mode=LOOP
+11-10 15:10:58.713 10400 10400 I LocalMusic: 已找到 3 首本地音乐
+11-10 15:11:07.795 10590 10590 I LocalMusic: 正在扫描音乐库
+11-10 15:11:08.366 10590 10590 I LocalMusic: 正在扫描音乐库
+11-10 15:11:08.382 10590 10590 I LocalMusic: 正在扫描音乐库
+11-10 15:11:08.612 10590 10590 I LocalMusic: restored id=1000000021 progress=8025 mode=LOOP
+11-10 15:11:08.612 10590 10590 I LocalMusic: 已找到 3 首本地音乐
+11-10 15:11:09.039 10590 10590 I LocalMusic: prepare id=1000000021 title=03_Coastal_Road auto=true
+11-10 15:11:10.777 10590 10590 I LocalMusic: prepare id=1000000020 title=02_City_Lights auto=true
+11-10 15:11:13.249 10590 10590 I LocalMusic: prepare id=1000000021 title=03_Coastal_Road auto=true
+11-10 15:11:13.757 10590 10590 I LocalMusic: saved id=1000000021 progress=155 mode=LOOP playing=true
+11-10 15:11:14.188 10590 10590 I LocalMusic: prepare id=1000000020 title=02_City_Lights auto=true
+11-10 15:11:15.200 10590 10590 I LocalMusic: saved id=1000000020 progress=723 mode=LOOP playing=true
+11-10 15:11:19.210 10590 10590 I LocalMusic: saved id=1000000020 progress=3870 mode=LOOP playing=true
+11-10 15:11:22.976 10590 10590 I LocalMusic: saved id=1000000020 progress=28485 mode=LOOP playing=true
+11-10 15:11:24.785 10896 10896 I LocalMusic: 正在扫描音乐库
+11-10 15:11:25.886 10896 10896 I LocalMusic: restored id=1000000020 progress=28485 mode=LOOP
+11-10 15:11:25.889 10896 10896 I LocalMusic: 已找到 3 首本地音乐
+11-10 15:11:26.022 10896 10896 I LocalMusic: prepare id=1000000020 title=02_City_Lights auto=true
+11-10 15:11:26.057 10896 10896 I LocalMusic: 正在扫描音乐库
+11-10 15:11:26.291 10896 10896 I LocalMusic: 已找到 3 首本地音乐
+11-10 15:11:29.793  7831  7831 I FocusScenario: request=2 result=1
+11-10 15:11:29.839 10896 10896 I LocalMusic: focus TRANSIENT resume=true
+11-10 15:11:30.845 10896 10896 I LocalMusic: saved id=1000000020 progress=29612 mode=LOOP playing=true
+11-10 15:11:31.714 10896 10896 I LocalMusic: focus GAIN playing=true
+11-10 15:11:35.675  7831  7831 I FocusScenario: request=3 result=1
+11-10 15:11:36.109 10896 10896 I LocalMusic: saved id=1000000020 progress=32890 mode=LOOP playing=true
+11-10 15:11:36.393 10896 10896 I LocalMusic: saved id=1000000020 progress=33158 mode=LOOP playing=true
+11-10 15:11:41.277  7831  7831 I FocusScenario: request=1 result=1
+11-10 15:11:41.460 10896 10896 I LocalMusic: saved id=1000000020 progress=36898 mode=LOOP playing=true
+11-10 15:11:41.835 10896 10896 I LocalMusic: saved id=1000000020 progress=37274 mode=LOOP playing=true
+11-10 15:11:41.875 10896 10896 I LocalMusic: focus LOSS manual resume required
+11-10 15:11:42.876 10896 10896 I LocalMusic: saved id=1000000020 progress=37274 mode=LOOP playing=false
+11-10 15:11:46.490 10896 10896 I LocalMusic: saved id=1000000020 progress=40038 mode=LOOP playing=true
+11-10 15:11:46.951 10896 10896 I LocalMusic: saved id=1000000020 progress=40496 mode=LOOP playing=true
+11-10 15:11:51.059 10896 10896 I LocalMusic: 正在扫描音乐库
+11-10 15:11:51.258 10896 10896 I LocalMusic: 已找到 3 首本地音乐
+11-10 15:11:51.987 10896 10896 I LocalMusic: saved id=1000000020 progress=40112 mode=LOOP playing=true

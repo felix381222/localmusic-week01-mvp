@@ -1,0 +1,959 @@
+** Dumping CarAudioService
+
+*CarAudioService*
+  Configurations:
+    Run in legacy mode? false
+    Rely on core audio for volume? false
+    Rely on core audio for routing? false
+    Audio Patch APIs enabled? false
+    Persist master mute state? false
+    Use hal ducking signals? true
+    Volume key event timeout ms: 3000
+    Car audio configuration path: /vendor/etc/car_audio_configuration.xml
+  
+  Current State:
+    Master muted? false
+    Audio enabled? true
+  
+  Volume Group Mute Enabled? true
+  Volume Group Events Enabled? true
+  Use fade manager configuration? true
+  Use min/max activation volume? true
+  Use isolated focus for dynamic devices? false
+  Allow key events to dynamic devices? false
+  
+  CarVolume
+    Volume priority list version 1
+    Volume key event timeout 3000 ms
+    Car audio contexts priorities
+      Car audio context NAVIGATION[id=2] priority 0
+        Attribute: AudioAttributes: usage=USAGE_ASSISTANCE_NAVIGATION_GUIDANCE content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+      Car audio context CALL[id=5] priority 1
+        Attribute: AudioAttributes: usage=USAGE_VOICE_COMMUNICATION content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+        Attribute: AudioAttributes: usage=USAGE_CALL_ASSISTANT content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+        Attribute: AudioAttributes: usage=USAGE_VOICE_COMMUNICATION_SIGNALLING content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+      Car audio context MUSIC[id=1] priority 2
+        Attribute: AudioAttributes: usage=USAGE_UNKNOWN content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+        Attribute: AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+        Attribute: AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+      Car audio context ANNOUNCEMENT[id=12] priority 3
+        Attribute: AudioAttributes: usage=USAGE_ANNOUNCEMENT content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+      Car audio context VOICE_COMMAND[id=3] priority 4
+        Attribute: AudioAttributes: usage=USAGE_ASSISTANCE_ACCESSIBILITY content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+        Attribute: AudioAttributes: usage=USAGE_ASSISTANT content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+      Car audio context CALL_RING[id=4] priority 5
+        Attribute: AudioAttributes: usage=USAGE_NOTIFICATION_RINGTONE content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+      Car audio context SYSTEM_SOUND[id=8] priority 6
+        Attribute: AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+      Car audio context SAFETY[id=10] priority 7
+        Attribute: AudioAttributes: usage=USAGE_SAFETY content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+      Car audio context ALARM[id=6] priority 8
+        Attribute: AudioAttributes: usage=USAGE_ALARM content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+      Car audio context NOTIFICATION[id=7] priority 9
+        Attribute: AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+        Attribute: AudioAttributes: usage=USAGE_NOTIFICATION_EVENT content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+      Car audio context VEHICLE_STATUS[id=11] priority 10
+        Attribute: AudioAttributes: usage=USAGE_VEHICLE_STATUS content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+      Car audio context EMERGENCY[id=9] priority 11
+        Attribute: AudioAttributes: usage=USAGE_EMERGENCY content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+  
+  CarAudioContext
+    Context MUSIC id 1
+      AudioAttributes: usage=USAGE_UNKNOWN content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+      AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+      AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+    Context NAVIGATION id 2
+      AudioAttributes: usage=USAGE_ASSISTANCE_NAVIGATION_GUIDANCE content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+    Context VOICE_COMMAND id 3
+      AudioAttributes: usage=USAGE_ASSISTANCE_ACCESSIBILITY content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+      AudioAttributes: usage=USAGE_ASSISTANT content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+    Context CALL_RING id 4
+      AudioAttributes: usage=USAGE_NOTIFICATION_RINGTONE content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+    Context CALL id 5
+      AudioAttributes: usage=USAGE_VOICE_COMMUNICATION content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+      AudioAttributes: usage=USAGE_CALL_ASSISTANT content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+      AudioAttributes: usage=USAGE_VOICE_COMMUNICATION_SIGNALLING content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+    Context ALARM id 6
+      AudioAttributes: usage=USAGE_ALARM content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+    Context NOTIFICATION id 7
+      AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+      AudioAttributes: usage=USAGE_NOTIFICATION_EVENT content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+    Context SYSTEM_SOUND id 8
+      AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+    Context EMERGENCY id 9
+      AudioAttributes: usage=USAGE_EMERGENCY content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+    Context SAFETY id 10
+      AudioAttributes: usage=USAGE_SAFETY content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+    Context VEHICLE_STATUS id 11
+      AudioAttributes: usage=USAGE_VEHICLE_STATUS content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+    Context ANNOUNCEMENT id 12
+      AudioAttributes: usage=USAGE_ANNOUNCEMENT content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+    Context INVALID id 0
+      AudioAttributes: usage=unknown usage 15 content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+  
+  CarAudioZone(primary zone:0) isPrimary? true
+    Current Config Id: 0
+    Input Audio Device Addresses
+      Device Address(Built-In Mic)
+      Device Address(Built-In Back Mic)
+    
+    Audio Zone Configurations[1]
+      CarAudioZoneConfig(primary zone config 0:0) of zone 0 isDefault? true
+        Is active (true)
+        Is selected (true)
+        CarVolumeGroup(0)
+          Name(config 0 group 0)
+          Zone Id(0)
+          Configuration Id(0)
+          Is Muted(false)
+          UserId(-2)
+          Persist Volume Group Mute(false)
+          Step size: 100
+          Gain values (min / max / default/ current): -3200 600 0 0
+          Gain indexes (min / max / default / current): 0 38 32 32
+          Activation gain (min index / max index / invocation type): 0 34 1
+          Context: MUSIC -> Address: bus0_media_out
+          Context: NOTIFICATION -> Address: bus6_notification_out
+          Context: ANNOUNCEMENT -> Address: bus0_media_out
+          CarAudioDeviceInfo Device(bus0_media_out)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          CarAudioDeviceInfo Device(bus6_notification_out)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          CarAudioDeviceInfo Device(bus0_media_out)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          Reported reasons:
+          Gain infos:
+            Blocked: false
+            Limited: false
+            Attenuated: false
+            Muted by HAL: false
+          
+        CarVolumeGroup(1)
+          Name(config 0 group 1)
+          Zone Id(0)
+          Configuration Id(0)
+          Is Muted(false)
+          UserId(-2)
+          Persist Volume Group Mute(false)
+          Step size: 100
+          Gain values (min / max / default/ current): -3200 600 0 0
+          Gain indexes (min / max / default / current): 0 38 32 32
+          Activation gain (min index / max index / invocation type): 8 34 3
+          Context: NAVIGATION -> Address: bus1_navigation_out
+          Context: VOICE_COMMAND -> Address: bus2_voice_command_out
+          CarAudioDeviceInfo Device(bus1_navigation_out)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          CarAudioDeviceInfo Device(bus2_voice_command_out)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          Reported reasons:
+          Gain infos:
+            Blocked: false
+            Limited: false
+            Attenuated: false
+            Muted by HAL: false
+          
+        CarVolumeGroup(2)
+          Name(config 0 group 2)
+          Zone Id(0)
+          Configuration Id(0)
+          Is Muted(false)
+          UserId(-2)
+          Persist Volume Group Mute(false)
+          Step size: 100
+          Gain values (min / max / default/ current): -3200 600 0 0
+          Gain indexes (min / max / default / current): 0 38 32 32
+          Activation gain (min index / max index / invocation type): 8 34 7
+          Context: CALL_RING -> Address: bus3_call_ring_out
+          Context: CALL -> Address: bus4_call_out
+          CarAudioDeviceInfo Device(bus3_call_ring_out)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          CarAudioDeviceInfo Device(bus4_call_out)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          Reported reasons:
+          Gain infos:
+            Blocked: false
+            Limited: false
+            Attenuated: false
+            Muted by HAL: false
+          
+        CarVolumeGroup(3)
+          Name(config 0 group 3)
+          Zone Id(0)
+          Configuration Id(0)
+          Is Muted(false)
+          UserId(-2)
+          Persist Volume Group Mute(false)
+          Step size: 100
+          Gain values (min / max / default/ current): -3200 600 0 0
+          Gain indexes (min / max / default / current): 0 38 32 32
+          Activation gain (min index / max index / invocation type): 8 34 3
+          Context: ALARM -> Address: bus5_alarm_out
+          Context: SYSTEM_SOUND -> Address: bus7_system_sound_out
+          Context: EMERGENCY -> Address: bus7_system_sound_out
+          Context: SAFETY -> Address: bus7_system_sound_out
+          Context: VEHICLE_STATUS -> Address: bus7_system_sound_out
+          CarAudioDeviceInfo Device(bus5_alarm_out)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          CarAudioDeviceInfo Device(bus7_system_sound_out)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          CarAudioDeviceInfo Device(bus7_system_sound_out)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          CarAudioDeviceInfo Device(bus7_system_sound_out)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          CarAudioDeviceInfo Device(bus7_system_sound_out)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          Reported reasons:
+          Gain infos:
+            Blocked: false
+            Limited: false
+            Attenuated: false
+            Muted by HAL: false
+          
+        Is fade manager configuration enabled: true
+        Default car audio fade manager config name: relaxed fading
+        Transient car audio fade manager configurations#: 5
+          Name: aggressive fading, Audio attribute: AudioAttributes: usage=USAGE_VOICE_COMMUNICATION content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+          Name: disabled fading, Audio attribute: AudioAttributes: usage=USAGE_EMERGENCY content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+          Name: aggressive fading, Audio attribute: AudioAttributes: usage=USAGE_SAFETY content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+          Name: aggressive fading, Audio attribute: AudioAttributes: usage=USAGE_VEHICLE_STATUS content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+          Name: aggressive fading, Audio attribute: AudioAttributes: usage=USAGE_ANNOUNCEMENT content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+    
+  CarAudioZone(rear seat zone 1:1) isPrimary? false
+    Current Config Id: 0
+    Input Audio Device Addresses
+    
+    Audio Zone Configurations[2]
+      CarAudioZoneConfig(rear seat zone 1 config 0:0) of zone 1 isDefault? true
+        Is active (true)
+        Is selected (true)
+        CarVolumeGroup(0)
+          Name(config 0 group 0)
+          Zone Id(1)
+          Configuration Id(0)
+          Is Muted(false)
+          UserId(-2)
+          Persist Volume Group Mute(false)
+          Step size: 100
+          Gain values (min / max / default/ current): -3200 600 0 0
+          Gain indexes (min / max / default / current): 0 38 32 32
+          Activation gain (min index / max index / invocation type): 0 38 7
+          Context: MUSIC -> Address: bus100_audio_zone_1
+          CarAudioDeviceInfo Device(bus100_audio_zone_1)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          Reported reasons:
+          Gain infos:
+            Blocked: false
+            Limited: false
+            Attenuated: false
+            Muted by HAL: false
+          
+        CarVolumeGroup(1)
+          Name(config 0 group 1)
+          Zone Id(1)
+          Configuration Id(0)
+          Is Muted(false)
+          UserId(-2)
+          Persist Volume Group Mute(false)
+          Step size: 100
+          Gain values (min / max / default/ current): -3200 600 0 0
+          Gain indexes (min / max / default / current): 0 38 32 32
+          Activation gain (min index / max index / invocation type): 0 38 7
+          Context: NAVIGATION -> Address: bus101_audio_zone_1
+          Context: VOICE_COMMAND -> Address: bus101_audio_zone_1
+          Context: CALL_RING -> Address: bus101_audio_zone_1
+          Context: CALL -> Address: bus101_audio_zone_1
+          Context: ALARM -> Address: bus101_audio_zone_1
+          Context: NOTIFICATION -> Address: bus101_audio_zone_1
+          Context: SYSTEM_SOUND -> Address: bus101_audio_zone_1
+          Context: EMERGENCY -> Address: bus101_audio_zone_1
+          Context: SAFETY -> Address: bus101_audio_zone_1
+          Context: VEHICLE_STATUS -> Address: bus101_audio_zone_1
+          Context: ANNOUNCEMENT -> Address: bus101_audio_zone_1
+          CarAudioDeviceInfo Device(bus101_audio_zone_1)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          CarAudioDeviceInfo Device(bus101_audio_zone_1)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          CarAudioDeviceInfo Device(bus101_audio_zone_1)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          CarAudioDeviceInfo Device(bus101_audio_zone_1)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          CarAudioDeviceInfo Device(bus101_audio_zone_1)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          CarAudioDeviceInfo Device(bus101_audio_zone_1)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          CarAudioDeviceInfo Device(bus101_audio_zone_1)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          CarAudioDeviceInfo Device(bus101_audio_zone_1)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          CarAudioDeviceInfo Device(bus101_audio_zone_1)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          CarAudioDeviceInfo Device(bus101_audio_zone_1)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          CarAudioDeviceInfo Device(bus101_audio_zone_1)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          Reported reasons:
+          Gain infos:
+            Blocked: false
+            Limited: false
+            Attenuated: false
+            Muted by HAL: false
+          
+        Is fade manager configuration enabled: true
+        Default car audio fade manager config name: aggressive fading
+        Transient car audio fade manager configurations#: 5
+          Name: disabled fading, Audio attribute: AudioAttributes: usage=USAGE_VOICE_COMMUNICATION content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+          Name: disabled fading, Audio attribute: AudioAttributes: usage=USAGE_EMERGENCY content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+          Name: disabled fading, Audio attribute: AudioAttributes: usage=USAGE_SAFETY content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+          Name: disabled fading, Audio attribute: AudioAttributes: usage=USAGE_VEHICLE_STATUS content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+          Name: disabled fading, Audio attribute: AudioAttributes: usage=USAGE_ANNOUNCEMENT content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+      CarAudioZoneConfig(rear seat zone 1 config 1:1) of zone 1 isDefault? false
+        Is active (true)
+        Is selected (false)
+        CarVolumeGroup(0)
+          Name(config 1 group 0)
+          Zone Id(1)
+          Configuration Id(1)
+          Is Muted(false)
+          UserId(-2)
+          Persist Volume Group Mute(false)
+          Step size: 100
+          Gain values (min / max / default/ current): -3200 600 0 0
+          Gain indexes (min / max / default / current): 0 38 32 32
+          Activation gain (min index / max index / invocation type): 0 38 7
+          Context: MUSIC -> Address: bus110_audio_zone_1
+          CarAudioDeviceInfo Device(bus110_audio_zone_1)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 -1
+          Reported reasons:
+          Gain infos:
+            Blocked: false
+            Limited: false
+            Attenuated: false
+            Muted by HAL: false
+          
+        CarVolumeGroup(1)
+          Name(config 1 group 1)
+          Zone Id(1)
+          Configuration Id(1)
+          Is Muted(false)
+          UserId(-2)
+          Persist Volume Group Mute(false)
+          Step size: 100
+          Gain values (min / max / default/ current): -3200 600 0 0
+          Gain indexes (min / max / default / current): 0 38 32 32
+          Activation gain (min index / max index / invocation type): 0 38 7
+          Context: NAVIGATION -> Address: bus111_audio_zone_1
+          Context: VOICE_COMMAND -> Address: bus111_audio_zone_1
+          Context: CALL_RING -> Address: bus111_audio_zone_1
+          Context: CALL -> Address: bus111_audio_zone_1
+          Context: ALARM -> Address: bus111_audio_zone_1
+          Context: NOTIFICATION -> Address: bus111_audio_zone_1
+          Context: SYSTEM_SOUND -> Address: bus111_audio_zone_1
+          Context: EMERGENCY -> Address: bus111_audio_zone_1
+          Context: SAFETY -> Address: bus111_audio_zone_1
+          Context: VEHICLE_STATUS -> Address: bus111_audio_zone_1
+          Context: ANNOUNCEMENT -> Address: bus111_audio_zone_1
+          CarAudioDeviceInfo Device(bus111_audio_zone_1)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 -1
+          CarAudioDeviceInfo Device(bus111_audio_zone_1)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 -1
+          CarAudioDeviceInfo Device(bus111_audio_zone_1)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 -1
+          CarAudioDeviceInfo Device(bus111_audio_zone_1)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 -1
+          CarAudioDeviceInfo Device(bus111_audio_zone_1)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 -1
+          CarAudioDeviceInfo Device(bus111_audio_zone_1)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 -1
+          CarAudioDeviceInfo Device(bus111_audio_zone_1)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 -1
+          CarAudioDeviceInfo Device(bus111_audio_zone_1)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 -1
+          CarAudioDeviceInfo Device(bus111_audio_zone_1)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 -1
+          CarAudioDeviceInfo Device(bus111_audio_zone_1)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 -1
+          CarAudioDeviceInfo Device(bus111_audio_zone_1)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 -1
+          Reported reasons:
+          Gain infos:
+            Blocked: false
+            Limited: false
+            Attenuated: false
+            Muted by HAL: false
+          
+        Is fade manager configuration enabled: true
+        Default car audio fade manager config name: aggressive fading
+        Transient car audio fade manager configurations#: 5
+          Name: disabled fading, Audio attribute: AudioAttributes: usage=USAGE_VOICE_COMMUNICATION content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+          Name: disabled fading, Audio attribute: AudioAttributes: usage=USAGE_EMERGENCY content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+          Name: disabled fading, Audio attribute: AudioAttributes: usage=USAGE_SAFETY content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+          Name: disabled fading, Audio attribute: AudioAttributes: usage=USAGE_VEHICLE_STATUS content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+          Name: disabled fading, Audio attribute: AudioAttributes: usage=USAGE_ANNOUNCEMENT content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+    
+  CarAudioZone(rear seat zone 2:2) isPrimary? false
+    Current Config Id: 0
+    Input Audio Device Addresses
+    
+    Audio Zone Configurations[2]
+      CarAudioZoneConfig(rear seat zone 2 config 0:0) of zone 2 isDefault? true
+        Is active (true)
+        Is selected (true)
+        CarVolumeGroup(0)
+          Name(config 0 group 0)
+          Zone Id(2)
+          Configuration Id(0)
+          Is Muted(false)
+          UserId(-2)
+          Persist Volume Group Mute(false)
+          Step size: 100
+          Gain values (min / max / default/ current): -3200 600 0 0
+          Gain indexes (min / max / default / current): 0 38 32 32
+          Activation gain (min index / max index / invocation type): 0 38 7
+          Context: MUSIC -> Address: bus200_audio_zone_2
+          CarAudioDeviceInfo Device(bus200_audio_zone_2)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          Reported reasons:
+          Gain infos:
+            Blocked: false
+            Limited: false
+            Attenuated: false
+            Muted by HAL: false
+          
+        CarVolumeGroup(1)
+          Name(config 0 group 1)
+          Zone Id(2)
+          Configuration Id(0)
+          Is Muted(false)
+          UserId(-2)
+          Persist Volume Group Mute(false)
+          Step size: 100
+          Gain values (min / max / default/ current): -3200 600 0 0
+          Gain indexes (min / max / default / current): 0 38 32 32
+          Activation gain (min index / max index / invocation type): 0 38 7
+          Context: NAVIGATION -> Address: bus201_audio_zone_2
+          Context: VOICE_COMMAND -> Address: bus201_audio_zone_2
+          Context: CALL_RING -> Address: bus201_audio_zone_2
+          Context: CALL -> Address: bus201_audio_zone_2
+          Context: ALARM -> Address: bus201_audio_zone_2
+          Context: NOTIFICATION -> Address: bus201_audio_zone_2
+          Context: SYSTEM_SOUND -> Address: bus201_audio_zone_2
+          Context: EMERGENCY -> Address: bus201_audio_zone_2
+          Context: SAFETY -> Address: bus201_audio_zone_2
+          Context: VEHICLE_STATUS -> Address: bus201_audio_zone_2
+          Context: ANNOUNCEMENT -> Address: bus201_audio_zone_2
+          CarAudioDeviceInfo Device(bus201_audio_zone_2)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          CarAudioDeviceInfo Device(bus201_audio_zone_2)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          CarAudioDeviceInfo Device(bus201_audio_zone_2)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          CarAudioDeviceInfo Device(bus201_audio_zone_2)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          CarAudioDeviceInfo Device(bus201_audio_zone_2)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          CarAudioDeviceInfo Device(bus201_audio_zone_2)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          CarAudioDeviceInfo Device(bus201_audio_zone_2)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          CarAudioDeviceInfo Device(bus201_audio_zone_2)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          CarAudioDeviceInfo Device(bus201_audio_zone_2)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          CarAudioDeviceInfo Device(bus201_audio_zone_2)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          CarAudioDeviceInfo Device(bus201_audio_zone_2)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 0
+          Reported reasons:
+          Gain infos:
+            Blocked: false
+            Limited: false
+            Attenuated: false
+            Muted by HAL: false
+          
+        Is fade manager configuration enabled: true
+        Default car audio fade manager config name: aggressive fading
+        Transient car audio fade manager configurations#: 5
+          Name: disabled fading, Audio attribute: AudioAttributes: usage=USAGE_VOICE_COMMUNICATION content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+          Name: disabled fading, Audio attribute: AudioAttributes: usage=USAGE_EMERGENCY content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+          Name: disabled fading, Audio attribute: AudioAttributes: usage=USAGE_SAFETY content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+          Name: disabled fading, Audio attribute: AudioAttributes: usage=USAGE_VEHICLE_STATUS content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+          Name: disabled fading, Audio attribute: AudioAttributes: usage=USAGE_ANNOUNCEMENT content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+      CarAudioZoneConfig(rear seat zone 2 config 1:1) of zone 2 isDefault? false
+        Is active (true)
+        Is selected (false)
+        CarVolumeGroup(0)
+          Name(config 1 group 0)
+          Zone Id(2)
+          Configuration Id(1)
+          Is Muted(false)
+          UserId(-2)
+          Persist Volume Group Mute(false)
+          Step size: 100
+          Gain values (min / max / default/ current): -3200 600 0 0
+          Gain indexes (min / max / default / current): 0 38 32 32
+          Activation gain (min index / max index / invocation type): 0 38 7
+          Context: MUSIC -> Address: bus210_audio_zone_2
+          CarAudioDeviceInfo Device(bus210_audio_zone_2)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 -1
+          Reported reasons:
+          Gain infos:
+            Blocked: false
+            Limited: false
+            Attenuated: false
+            Muted by HAL: false
+          
+        CarVolumeGroup(1)
+          Name(config 1 group 1)
+          Zone Id(2)
+          Configuration Id(1)
+          Is Muted(false)
+          UserId(-2)
+          Persist Volume Group Mute(false)
+          Step size: 100
+          Gain values (min / max / default/ current): -3200 600 0 0
+          Gain indexes (min / max / default / current): 0 38 32 32
+          Activation gain (min index / max index / invocation type): 0 38 7
+          Context: NAVIGATION -> Address: bus211_audio_zone_2
+          Context: VOICE_COMMAND -> Address: bus211_audio_zone_2
+          Context: CALL_RING -> Address: bus211_audio_zone_2
+          Context: CALL -> Address: bus211_audio_zone_2
+          Context: ALARM -> Address: bus211_audio_zone_2
+          Context: NOTIFICATION -> Address: bus211_audio_zone_2
+          Context: SYSTEM_SOUND -> Address: bus211_audio_zone_2
+          Context: EMERGENCY -> Address: bus211_audio_zone_2
+          Context: SAFETY -> Address: bus211_audio_zone_2
+          Context: VEHICLE_STATUS -> Address: bus211_audio_zone_2
+          Context: ANNOUNCEMENT -> Address: bus211_audio_zone_2
+          CarAudioDeviceInfo Device(bus211_audio_zone_2)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 -1
+          CarAudioDeviceInfo Device(bus211_audio_zone_2)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 -1
+          CarAudioDeviceInfo Device(bus211_audio_zone_2)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 -1
+          CarAudioDeviceInfo Device(bus211_audio_zone_2)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 -1
+          CarAudioDeviceInfo Device(bus211_audio_zone_2)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 -1
+          CarAudioDeviceInfo Device(bus211_audio_zone_2)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 -1
+          CarAudioDeviceInfo Device(bus211_audio_zone_2)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 -1
+          CarAudioDeviceInfo Device(bus211_audio_zone_2)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 -1
+          CarAudioDeviceInfo Device(bus211_audio_zone_2)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 -1
+          CarAudioDeviceInfo Device(bus211_audio_zone_2)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 -1
+          CarAudioDeviceInfo Device(bus211_audio_zone_2)
+          CarAudioDeviceInfo Type(21)
+            Is active (true)
+            Routing with Dynamic Mix enabled (true)
+            sample rate / encoding format / channel count: 48000 2 2
+            Gain values (min / max / default/ current): -3200 600 0 -1
+          Reported reasons:
+          Gain infos:
+            Blocked: false
+            Limited: false
+            Attenuated: false
+            Muted by HAL: false
+          
+        Is fade manager configuration enabled: true
+        Default car audio fade manager config name: aggressive fading
+        Transient car audio fade manager configurations#: 5
+          Name: disabled fading, Audio attribute: AudioAttributes: usage=USAGE_VOICE_COMMUNICATION content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+          Name: disabled fading, Audio attribute: AudioAttributes: usage=USAGE_EMERGENCY content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+          Name: disabled fading, Audio attribute: AudioAttributes: usage=USAGE_SAFETY content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+          Name: disabled fading, Audio attribute: AudioAttributes: usage=USAGE_VEHICLE_STATUS content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+          Name: disabled fading, Audio attribute: AudioAttributes: usage=USAGE_ANNOUNCEMENT content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null
+    
+  
+  UserId to Zone Mapping:
+    UserId 10 mapped to zone 0
+    UserId 10 mapped to zone 1
+    UserId 10 mapped to zone 2
+  
+  Audio Zone to Occupant Zone Mapping:
+    AudioZoneId 0 mapped to OccupantZoneId 0
+  
+  UID to Zone Mapping:
+  
+  *CarZonesAudioFocus*
+    Has Focus Callback: true
+    Car Zones Audio Focus Listeners:
+      Zone Id: 0
+        *CarAudioFocus*
+          Audio Zone ID: 0
+          Is focus restricted? false
+          Is external focus eval enabled? false
+          
+          Reject Navigation on Call: false
+          Current Focus Holders:
+            android.media.AudioManager@d83666ecom.example.automediaplayer.manager.AndroidFocusBackend$$ExternalSyntheticLambda0@13c510f - AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_MUSIC flags=0x800 tags= bundle=null
+              Receives Duck Events: false, Wants Pause Instead of Ducking: false, Is Ducked: false
+              Is Unblocked: true
+            android.media.AudioManager@d68cd56com.example.localmusic.scenario.FocusActivity$$ExternalSyntheticLambda1@ab3d1d7 - AudioAttributes: usage=USAGE_ASSISTANCE_NAVIGATION_GUIDANCE content=CONTENT_TYPE_SPEECH flags=0x800 tags= bundle=null
+              Receives Duck Events: false, Wants Pause Instead of Ducking: false, Is Ducked: false
+              Is Unblocked: true
+          Transient Focus Losers:
+          Queued Delayed Focus: None
+          Focus Events:
+            2026-11-10T15:11:11.765584 - setRestrictFocus: is focus restricted false
+            2026-11-10T15:11:11.775867 - onAudioFocusAbandon for client android.media.AudioManager@af1ffd2com.example.automediaplayer.manager.AndroidFocusBackend$$ExternalSyntheticLambda0@36818a3
+            2026-11-10T15:11:12.375745 - onAudioFocusRequest for client android.media.AudioManager@af1ffd2com.example.automediaplayer.manager.AndroidFocusBackend$$ExternalSyntheticLambda0@2749b71 with gain type GAIN resulted in REQUEST_GRANTED
+            2026-11-10T15:11:23.797722 - onAudioFocusAbandon for client android.media.AudioManager@af1ffd2com.example.automediaplayer.manager.AndroidFocusBackend$$ExternalSyntheticLambda0@2749b71
+            2026-11-10T15:11:25.873267 - onAudioFocusRequest for client android.media.AudioManager@d83666ecom.example.automediaplayer.manager.AndroidFocusBackend$$ExternalSyntheticLambda0@13c510f with gain type GAIN resulted in REQUEST_GRANTED
+            2026-11-10T15:11:29.791183 - sendFocusLoss for client android.media.AudioManager@d83666ecom.example.automediaplayer.manager.AndroidFocusBackend$$ExternalSyntheticLambda0@13c510f with loss type LOSS_TRANSIENT resulted in REQUEST_GRANTED
+            2026-11-10T15:11:29.792426 - onAudioFocusRequest for client android.media.AudioManager@926b3cecom.example.localmusic.scenario.FocusActivity$$ExternalSyntheticLambda1@f9782ef with gain type GAIN_TRANSIENT resulted in REQUEST_GRANTED
+            2026-11-10T15:11:31.695071 - onAudioFocusAbandon for client android.media.AudioManager@926b3cecom.example.localmusic.scenario.FocusActivity$$ExternalSyntheticLambda1@f9782ef
+            2026-11-10T15:11:31.696255 - dispatchFocusGainedLocked for client android.media.AudioManager@d83666ecom.example.automediaplayer.manager.AndroidFocusBackend$$ExternalSyntheticLambda0@13c510f with gain type GAIN resulted in REQUEST_GRANTED
+            2026-11-10T15:11:35.671947 - onAudioFocusRequest for client android.media.AudioManager@d68cd56com.example.localmusic.scenario.FocusActivity$$ExternalSyntheticLambda1@ab3d1d7 with gain type GAIN_TRANSIENT_MAY_DUCK resulted in REQUEST_GRANTED
+      Zone Id: 1
+        *CarAudioFocus*
+          Audio Zone ID: 1
+          Is focus restricted? false
+          Is external focus eval enabled? false
+          
+          Reject Navigation on Call: false
+          Current Focus Holders:
+          Transient Focus Losers:
+          Queued Delayed Focus: None
+          Focus Events:
+            2026-11-10T15:11:11.765602 - setRestrictFocus: is focus restricted false
+      Zone Id: 2
+        *CarAudioFocus*
+          Audio Zone ID: 2
+          Is focus restricted? false
+          Is external focus eval enabled? false
+          
+          Reject Navigation on Call: false
+          Current Focus Holders:
+          Transient Focus Losers:
+          Queued Delayed Focus: None
+          Focus Events:
+            2026-11-10T15:11:11.765620 - setRestrictFocus: is focus restricted false
+  
+  *AudioControlWrapperAidl*
+    Aidl Version: 3
+    Focus listener registered on HAL? true
+    Audio Gain Callback registered on HAL? true
+    Module change Callback set on HAL? true
+    Supported Features
+      - AUDIOCONTROL_FEATURE_AUDIO_FOCUS
+      - AUDIOCONTROL_FEATURE_AUDIO_DUCKING
+      - AUDIOCONTROL_FEATURE_AUDIO_FOCUS_WITH_METADATA
+      - AUDIOCONTROL_FEATURE_AUDIO_GAIN_CALLBACK
+      - AUDIOCONTROL_FEATURE_AUDIO_MODULE_CALLBACK
+  
+  *HalAudioFocus*
+    Current focus requests:
+      Zone 0:
+      Zone 1:
+      Zone 2:
+  
+  *CarDucking*
+    Ducking Info for zone 0 
+      Addresses to duck: bus0_media_out
+      Addresses to unduck: 
+      Audio Attributes holding focus:
+        usage=AUDIO_USAGE_MEDIA, content type=2, tags=
+        usage=AUDIO_USAGE_ASSISTANCE_NAVIGATION_GUIDANCE, content type=1, tags=
+      
+    Ducking Info for zone 1 
+      Addresses to duck: 
+      Addresses to unduck: 
+      Audio Attributes holding focus:
+      
+    Ducking Info for zone 2 
+      Addresses to duck: 
+      Addresses to unduck: 
+      Audio Attributes holding focus:
+      
+  CarVolumeGroupMuting
+    Is muting restricted? false
+    Zone ID: 0
+    Muted Devices:
+    Un-muted Devices:
+      0 bus6_notification_out
+      1 bus0_media_out
+      2 bus2_voice_command_out
+      3 bus1_navigation_out
+      4 bus3_call_ring_out
+      5 bus4_call_out
+      6 bus5_alarm_out
+      7 bus7_system_sound_out
+    Zone ID: 1
+    Muted Devices:
+    Un-muted Devices:
+      0 bus100_audio_zone_1
+      1 bus101_audio_zone_1
+    Zone ID: 2
+    Muted Devices:
+    Un-muted Devices:
+      0 bus200_audio_zone_2
+      1 bus201_audio_zone_2
+  CarAudioPlaybackCallback
+    Audio playback callback for zones
+      Audio zone: 0
+      Last active configs:
+      Audio attributes start times:
+        Audio Attributes AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_MUSIC flags=0x800 tags= bundle=null mapped to start time of 2249104
+      Audio zone: 1
+      Last active configs:
+      Audio attributes start times:
+      Audio zone: 2
+      Last active configs:
+      Audio attributes start times:
+  Is audio mirroring enabled? No
+  Media request handler:
+    Media request callbacks[0]:
+    Assigned occupant zones[0]:
+    Request id to callback[0]:
+    Request id to approver[0]:
+  Number of car audio configs callback registered: 1
+  Car audio fade configurations available? true
+    Available fade manager configurations: 4
+    1. CarAudioFadeConfiguration {name = dynamic device fading, fade manager configuration = FadeManagerConfiguration { fade state = FADE_STATE_ENABLED_DEFAULT, fade out duration = 800, fade in duration = 500, offenders fade in delay = 2000, fade volume shapers for audio attributes = {AudioAttributes: usage=USAGE_ASSISTANT content=CONTENT_TYPE_UNKNOWN flags=0x800 tags=oem_specific_tag2 bundle=null=android.media.FadeManagerConfiguration$FadeVolumeShaperConfigsWrapper@8cc37a8d}, fadeable usages = [13, 11, 12, 16, 5, 1003], unfadeable content types = [1], unfadeable player types = [13, 3], unfadeable uids = [], unfadeable audio attributes = [AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN flags=0x800 tags=oem_specific_tag1 bundle=null]}}
+    2. CarAudioFadeConfiguration {name = relaxed fading, fade manager configuration = FadeManagerConfiguration { fade state = FADE_STATE_ENABLED_DEFAULT, fade out duration = 800, fade in duration = 500, offenders fade in delay = 2000, fade volume shapers for audio attributes = {AudioAttributes: usage=USAGE_ASSISTANT content=CONTENT_TYPE_UNKNOWN flags=0x800 tags=oem_specific_tag2 bundle=null=android.media.FadeManagerConfiguration$FadeVolumeShaperConfigsWrapper@8cc37a8d}, fadeable usages = [1, 14, 13, 11, 12, 16, 5, 1003], unfadeable content types = [1], unfadeable player types = [13, 3], unfadeable uids = [], unfadeable audio attributes = [AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN flags=0x800 tags=oem_specific_tag1 bundle=null]}}
+    3. CarAudioFadeConfiguration {name = disabled fading, fade manager configuration = FadeManagerConfiguration { fade state = FADE_STATE_DISABLED, fade out duration = 2000, fade in duration = 1000, offenders fade in delay = 2000, fade volume shapers for audio attributes = {}, fadeable usages = [14, 1], unfadeable content types = [1], unfadeable player types = [13, 3], unfadeable uids = [], unfadeable audio attributes = []}}
+    4. CarAudioFadeConfiguration {name = aggressive fading, fade manager configuration = FadeManagerConfiguration { fade state = FADE_STATE_ENABLED_DEFAULT, fade out duration = 2000, fade in duration = 1000, offenders fade in delay = 2000, fade volume shapers for audio attributes = {}, fadeable usages = [1, 14, 13, 11, 12, 16, 5, 1003], unfadeable content types = [1], unfadeable player types = [13, 3], unfadeable uids = [], unfadeable audio attributes = [AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN flags=0x800 tags=oem_specific_tag1 bundle=null, AudioAttributes: usage=USAGE_ASSISTANT content=CONTENT_TYPE_UNKNOWN flags=0x800 tags=oem_projection_service bundle=null]}}
+  Service Events:
+    2026-11-10T15:07:05.745618 - User already initialized during car audio service init, handling occupant zone config internally
+    2026-11-10T15:11:05.513034 - Audio control died while audio server is not running
+    2026-11-10T15:11:11.737960 - User already initialized during car audio service init, handling occupant zone config internally
+

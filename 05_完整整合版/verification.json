@@ -1,0 +1,14 @@
+{
+  "unit_tests_passed": 39,
+  "device_integration_tests_passed": 2,
+  "end_to_end_scenarios_passed": 13,
+  "source_pdf_pages": 350,
+  "converted_docx_images": 193,
+  "final_video_seconds": 270,
+  "hardware_pending": [
+    "真实USB热插拔",
+    "厂商hardkey.aar及KEYCODE_MODE"
+  ],
+  "release_signing": "Android Debug课程验收证书，APK Signature Scheme v2",
+  "file_count_without_index": 104
+}

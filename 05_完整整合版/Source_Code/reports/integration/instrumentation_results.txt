@@ -1,0 +1,15 @@
+INSTRUMENTATION_STATUS: class=LocalMusicDeviceIntegration
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=InstrumentationTestRunner
+INSTRUMENTATION_STATUS: numtests=2
+INSTRUMENTATION_STATUS: test=testSixFieldPreferencesRoundTrip
+INSTRUMENTATION_STATUS_CODE: 1
+.INSTRUMENTATION_STATUS: class=LocalMusicDeviceIntegration
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=InstrumentationTestRunner
+INSTRUMENTATION_STATUS: numtests=2
+INSTRUMENTATION_STATUS: test=testBrowsePlaybackSeekModesAndQueue
+INSTRUMENTATION_STATUS_CODE: 1
+.
+OK (2 tests)
+

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.automediaplayer.manager.AudioFocusManagerTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-11-10T15:09:55.732Z" hostname="塔兰达尔02" time="0.151">
+  <properties/>
+  <testcase name="transientLossUpdatesFocusAndNotifies" classname="com.example.automediaplayer.manager.AudioFocusManagerTest" time="0.117"/>
+  <testcase name="failedRequestDoesNotHaveFocus" classname="com.example.automediaplayer.manager.AudioFocusManagerTest" time="0.0"/>
+  <testcase name="gainUpdatesFocusAndNotifies" classname="com.example.automediaplayer.manager.AudioFocusManagerTest" time="0.019"/>
+  <testcase name="repeatedReleaseIsIdempotent" classname="com.example.automediaplayer.manager.AudioFocusManagerTest" time="0.0"/>
+  <testcase name="permanentLossUpdatesFocusAndNotifies" classname="com.example.automediaplayer.manager.AudioFocusManagerTest" time="0.001"/>
+  <testcase name="redundantPlayDoesNotRequestFocusAgain" classname="com.example.automediaplayer.manager.AudioFocusManagerTest" time="0.0"/>
+  <testcase name="releaseAfterTransientStillAbandonsSystemRequest" classname="com.example.automediaplayer.manager.AudioFocusManagerTest" time="0.0"/>
+  <testcase name="staleGainAfterReleaseCannotResume" classname="com.example.automediaplayer.manager.AudioFocusManagerTest" time="0.001"/>
+  <testcase name="grantedRequestHasFocus" classname="com.example.automediaplayer.manager.AudioFocusManagerTest" time="0.0"/>
+  <testcase name="duckAllowsPlaybackAndNotifies" classname="com.example.automediaplayer.manager.AudioFocusManagerTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

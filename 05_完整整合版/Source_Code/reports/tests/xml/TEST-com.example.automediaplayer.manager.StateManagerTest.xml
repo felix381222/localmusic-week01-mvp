@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.automediaplayer.manager.StateManagerTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-11-10T15:09:55.952Z" hostname="塔兰达尔02" time="0.05">
+  <properties/>
+  <testcase name="nullModeFallsBackToOrder" classname="com.example.automediaplayer.manager.StateManagerTest" time="0.007"/>
+  <testcase name="clearRemovesState" classname="com.example.automediaplayer.manager.StateManagerTest" time="0.002"/>
+  <testcase name="emptyStateIsInvalid" classname="com.example.automediaplayer.manager.StateManagerTest" time="0.005"/>
+  <testcase name="justBeforeExpiryIsValid" classname="com.example.automediaplayer.manager.StateManagerTest" time="0.001"/>
+  <testcase name="malformedTypesAndNegativeProgressAreSafe" classname="com.example.automediaplayer.manager.StateManagerTest" time="0.005"/>
+  <testcase name="futureTimestampDoesNotRecover" classname="com.example.automediaplayer.manager.StateManagerTest" time="0.003"/>
+  <testcase name="expiresExactlyAtTwentyFourHours" classname="com.example.automediaplayer.manager.StateManagerTest" time="0.001"/>
+  <testcase name="normalStateRoundTrips" classname="com.example.automediaplayer.manager.StateManagerTest" time="0.001"/>
+  <testcase name="writesExactlySixFieldsInSingleTransaction" classname="com.example.automediaplayer.manager.StateManagerTest" time="0.001"/>
+  <testcase name="invalidModeFallsBackToOrder" classname="com.example.automediaplayer.manager.StateManagerTest" time="0.021"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

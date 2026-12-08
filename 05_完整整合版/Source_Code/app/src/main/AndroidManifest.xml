@@ -1,0 +1,19 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
+    <uses-feature android:name="android.software.activities_on_secondary_displays" android:required="false" />
+    <application android:theme="@style/AppTheme" android:label="座舱本地音乐" android:icon="@drawable/ic_music" android:allowBackup="false" android:supportsRtl="true">
+        <meta-data android:name="com.android.automotive" android:resource="@xml/automotive_app_desc" />
+        <activity android:name=".ui.MainActivity" android:exported="true" android:launchMode="singleTask">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+        </activity>
+        <activity android:name=".ui.PassengerActivity" android:exported="false" android:resizeableActivity="true" android:taskAffinity="com.example.automediaplayer.passenger" />
+        <service android:name=".service.MusicPlayService" android:exported="true" android:foregroundServiceType="mediaPlayback">
+            <intent-filter><action android:name="android.media.browse.MediaBrowserService" /></intent-filter>
+        </service>
+    </application>
+</manifest>

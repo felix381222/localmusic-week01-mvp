@@ -1,0 +1,1062 @@
+ACTIVITY MANAGER ACTIVITIES (dumpsys activity activities)
+Display #9 (activities from top to bottom):
+  * Task{4b53100 #1000052 type=standard A=1010251:com.example.automediaplayer.passenger isResizeable=true minWidth=-1 minHeight=-1 U=10 visible=true visibleRequested=true mode=fullscreen translucent=false sz=1}
+    mLastNonFullscreenBounds=Rect(453, 27 - 827, 693)
+    isSleeping=false
+    topResumedActivity=ActivityRecord{b4d2232 u10 com.example.automediaplayer/.ui.PassengerActivity t1000052}
+    * Hist  #0: ActivityRecord{b4d2232 u10 com.example.automediaplayer/.ui.PassengerActivity t1000052}
+      packageName=com.example.automediaplayer processName=com.example.automediaplayer
+      launchedFromUid=1010251 launchedFromPackage=com.example.automediaplayer launchedFromFeature=null userId=10
+      app=ProcessRecord{5839299 10896:com.example.automediaplayer/u10a251}
+      Intent { flg=0x18000000 cmp=com.example.automediaplayer/.ui.PassengerActivity }
+      rootOfTask=true task=Task{4b53100 #1000052 type=standard A=1010251:com.example.automediaplayer.passenger isResizeable=true minWidth=-1 minHeight=-1}
+      taskAffinity=1010251:com.example.automediaplayer.passenger
+      mActivityComponent=com.example.automediaplayer/.ui.PassengerActivity
+      baseDir=/data/app/~~k55JglqLUZ3F3Wczj8E0Iw==/com.example.automediaplayer-rU-ezRQ3nkrLbxDNLF_-7g==/base.apk
+      dataDir=/data/user/10/com.example.automediaplayer
+      stateNotNeeded=false componentSpecified=true mActivityType=standard
+      compat={171dpi overrideInvScale=1.0 overrideDensityInvScale=1.4285715 always-compat} theme=0x7f090000
+      mLastReportedConfigurations:
+        mGlobalConfig={1.0 310mcc260mnc [en_US] ldltr sw720dp w1280dp h720dp 229dpi xlrg long land car finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1280, 720) mAppBounds=Rect(0, 0 - 1280, 720) mMaxBounds=Rect(0, 0 - 1280, 720) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.70 fontWeightAdjustment=0}
+        mOverrideConfig={0.0 ?mcc0mnc ?localeList ?layoutDir sw720dp w1280dp h720dp 160dpi xlrg long land ?uimode ?night finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1280, 720) mAppBounds=Rect(0, 0 - 1280, 720) mMaxBounds=Rect(0, 0 - 1280, 720) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.4 ?fontWeightAdjustment}
+      mLastReportedActivityWindowInfo=ActivityWindowInfo{isEmbedded=false, taskBounds=Rect(0, 0 - 1280, 720), taskFragmentBounds=Rect(0, 0 - 1280, 720)}
+      CurrentConfiguration={1.0 310mcc260mnc [en_US] ldltr sw720dp w1280dp h720dp 160dpi xlrg long land car finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1280, 720) mAppBounds=Rect(0, 0 - 1280, 720) mMaxBounds=Rect(0, 0 - 1280, 720) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.4 fontWeightAdjustment=0}
+      RequestedOverrideConfiguration={0.0 ?mcc0mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mMaxBounds=Rect(0, 0 - 0, 0) mDisplayRotation=undefined mWindowingMode=undefined mActivityType=standard mAlwaysOnTop=undefined mRotation=undefined} ?fontWeightAdjustment}
+      ResolvedOverrideConfiguration={0.0 ?mcc0mnc ?localeList ?layoutDir sw720dp w1280dp h720dp ?density ?lsize ?long ?ldr ?wideColorGamut land ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=Rect(0, 0 - 1280, 720) mMaxBounds=Rect(0, 0 - 0, 0) mDisplayRotation=undefined mWindowingMode=undefined mActivityType=standard mAlwaysOnTop=undefined mRotation=undefined} s.4 ?fontWeightAdjustment}
+      taskDescription: label="null" icon=null iconResource=/0 iconFilename=null primaryColor=ff212121
+        backgroundColor=ff303030 statusBarColor=ff101918 navigationBarColor=ff101918
+       backgroundColorFloating=ff424242
+      launchFailed=false launchCount=1 lastLaunchTime=-1s927ms
+      mHaveState=false mIcicle=null
+      state=RESUMED delayedResume=false finishing=false
+      keysPaused=false inHistory=true idle=true
+      occludesParent=true noDisplay=false immersive=false launchMode=0
+      mActivityType=standard
+      mImeInsetsFrozenUntilStartInput=false
+      null SafeRegionBounds
+      windows=[Window{5d5cb73 u10 com.example.automediaplayer/com.example.automediaplayer.ui.PassengerActivity}]
+      windowType=2
+      mOccludesParent=true
+      overrideOrientation=SCREEN_ORIENTATION_UNSPECIFIED
+      requestedOrientation=SCREEN_ORIENTATION_UNSPECIFIED
+      mVisibleRequested=true mVisible=true mClientVisible=true reportedDrawn=true reportedVisible=true
+      mNumInterestingWindows=1 mNumDrawnWindows=1 allDrawn=true lastAllDrawn=false)
+      startingData=null firstWindowDrawn=true mIsExiting=false
+      nowVisible=true lastVisibleTime=-381ms
+      connections={ConnectionRecord{66587f4 u10 CR CAPS com.example.automediaplayer/.service.MusicPlayService:@da745c7 flags=0x1001}}
+      resizeMode=RESIZE_MODE_RESIZEABLE
+      mLastReportedMultiWindowMode=false mLastReportedPictureInPictureMode=false
+      supportsSizeChanges=SIZE_CHANGES_UNSUPPORTED_METADATA
+      configChanges=0x3
+      neverSandboxDisplayApis=false
+      alwaysSandboxDisplayApis=false
+      isTransparentPolicyRunning=false
+      areBoundsLetterboxed=false
+      isLetterboxRunning=false
+       mNeedsSafeRegionBounds=true
+       latestSafeRegionBoundsOnActivity=null
+
+  Resumed activities in task display areas (from top to bottom):
+    Resumed: ActivityRecord{b4d2232 u10 com.example.automediaplayer/.ui.PassengerActivity t1000052}
+
+Display #0 (activities from top to bottom):
+
+  * Task{225d267 #1000048 type=standard A=1010251:com.example.automediaplayer isResizeable=true minWidth=-1 minHeight=-1 U=10 visible=true visibleRequested=true mode=fullscreen translucent=false sz=1}
+    mLastNonFullscreenBounds=Rect(447, 77 - 634, 508)
+    isSleeping=false
+    topResumedActivity=ActivityRecord{bf73626 u10 com.example.automediaplayer/.ui.MainActivity t1000048}
+    * Hist  #0: ActivityRecord{bf73626 u10 com.example.automediaplayer/.ui.MainActivity t1000048}
+      packageName=com.example.automediaplayer processName=com.example.automediaplayer
+      launchedFromUid=0 launchedFromPackage=com.android.shell launchedFromFeature=null userId=10
+      app=ProcessRecord{5839299 10896:com.example.automediaplayer/u10a251}
+      Intent { flg=0x10000000 cmp=com.example.automediaplayer/.ui.MainActivity }
+      rootOfTask=true task=Task{225d267 #1000048 type=standard A=1010251:com.example.automediaplayer isResizeable=true minWidth=-1 minHeight=-1}
+      taskAffinity=1010251:com.example.automediaplayer
+      mActivityComponent=com.example.automediaplayer/.ui.MainActivity
+      baseDir=/data/app/~~k55JglqLUZ3F3Wczj8E0Iw==/com.example.automediaplayer-rU-ezRQ3nkrLbxDNLF_-7g==/base.apk
+      dataDir=/data/user/10/com.example.automediaplayer
+      stateNotNeeded=false componentSpecified=true mActivityType=standard
+      compat={171dpi overrideInvScale=1.0 overrideDensityInvScale=1.4285715 always-compat} theme=0x7f090000
+      mLastReportedConfigurations:
+        mGlobalConfig={1.0 310mcc260mnc [en_US] ldltr sw800dp w1440dp h704dp 171dpi xlrg long land car finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 600) mAppBounds=Rect(0, 0 - 1080, 528) mMaxBounds=Rect(0, 0 - 1080, 600) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.12 fontWeightAdjustment=0}
+        mOverrideConfig={1.0 310mcc260mnc [en_US] ldltr sw800dp w1440dp h704dp 120dpi xlrg long land car finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 600) mAppBounds=Rect(0, 0 - 1080, 528) mMaxBounds=Rect(0, 0 - 1080, 600) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.3 fontWeightAdjustment=0}
+      mLastReportedActivityWindowInfo=ActivityWindowInfo{isEmbedded=false, taskBounds=Rect(0, 0 - 1080, 600), taskFragmentBounds=Rect(0, 0 - 1080, 600)}
+      CurrentConfiguration={1.0 310mcc260mnc [en_US] ldltr sw800dp w1440dp h704dp 120dpi xlrg long land car finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 600) mAppBounds=Rect(0, 0 - 1080, 528) mMaxBounds=Rect(0, 0 - 1080, 600) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.6 fontWeightAdjustment=0}
+      RequestedOverrideConfiguration={0.0 ?mcc0mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mMaxBounds=Rect(0, 0 - 0, 0) mDisplayRotation=undefined mWindowingMode=undefined mActivityType=standard mAlwaysOnTop=undefined mRotation=undefined} ?fontWeightAdjustment}
+      ResolvedOverrideConfiguration={0.0 ?mcc0mnc ?localeList ?layoutDir sw800dp w1440dp h704dp ?density ?lsize ?long ?ldr ?wideColorGamut land ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=Rect(0, 0 - 1080, 528) mMaxBounds=Rect(0, 0 - 0, 0) mDisplayRotation=undefined mWindowingMode=undefined mActivityType=standard mAlwaysOnTop=undefined mRotation=undefined} s.6 ?fontWeightAdjustment}
+      taskDescription: label="null" icon=null iconResource=/0 iconFilename=null primaryColor=ff212121
+        backgroundColor=ff303030 statusBarColor=ff101918 navigationBarColor=ff101918
+       backgroundColorFloating=ff424242
+      launchFailed=false launchCount=0 lastLaunchTime=-27s87ms
+      mHaveState=false mIcicle=null
+      state=RESUMED delayedResume=false finishing=false
+      keysPaused=false inHistory=true idle=true
+      occludesParent=true noDisplay=false immersive=false launchMode=2
+      mActivityType=standard
+      mImeInsetsFrozenUntilStartInput=false
+      null SafeRegionBounds
+      windows=[Window{b383558 u10 com.example.automediaplayer/com.example.automediaplayer.ui.MainActivity}]
+      windowType=2
+      mOccludesParent=true
+      overrideOrientation=SCREEN_ORIENTATION_UNSPECIFIED
+      requestedOrientation=SCREEN_ORIENTATION_UNSPECIFIED
+      mVisibleRequested=true mVisible=true mClientVisible=true reportedDrawn=true reportedVisible=true
+      mNumInterestingWindows=1 mNumDrawnWindows=1 allDrawn=true lastAllDrawn=false)
+      startingData=null firstWindowDrawn=true mIsExiting=false
+      nowVisible=true lastVisibleTime=-8s877ms
+      connections={ConnectionRecord{d680ced u10 CR CAPS com.example.automediaplayer/.service.MusicPlayService:@7a74f04 flags=0x1001}}
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      mLastReportedMultiWindowMode=false mLastReportedPictureInPictureMode=false
+      supportsSizeChanges=SIZE_CHANGES_UNSUPPORTED_METADATA
+      configChanges=0x3
+      neverSandboxDisplayApis=false
+      alwaysSandboxDisplayApis=false
+      isTransparentPolicyRunning=false
+      areBoundsLetterboxed=false
+      isLetterboxRunning=false
+       mNeedsSafeRegionBounds=true
+       latestSafeRegionBoundsOnActivity=null
+
+  * Task{3a72e61 #1000046 type=standard A=1010189:com.android.car.mapsplaceholder isResizeable=true minWidth=-1 minHeight=-1 U=10 visible=false visibleRequested=false mode=multi-window translucent=true sz=1}
+    mBounds=Rect(312, 57 - 1068, 528)
+    mLastPausedActivity: ActivityRecord{718fdc8 u10 com.android.car.mapsplaceholder/.MapsPlaceholderActivity t1000046}
+    isSleeping=false
+    * Hist  #0: ActivityRecord{718fdc8 u10 com.android.car.mapsplaceholder/.MapsPlaceholderActivity t1000046}
+      packageName=com.android.car.mapsplaceholder processName=com.android.car.mapsplaceholder
+      launchedFromUid=1010163 launchedFromPackage=com.android.car.carlauncher launchedFromFeature=null userId=10
+      app=ProcessRecord{fce4899 10448:com.android.car.mapsplaceholder/u10a189}
+      Intent { act=android.intent.action.MAIN cat=[android.intent.category.APP_MAPS] flg=0x10800000 cmp=com.android.car.mapsplaceholder/.MapsPlaceholderActivity }
+      rootOfTask=true task=Task{3a72e61 #1000046 type=standard A=1010189:com.android.car.mapsplaceholder isResizeable=true minWidth=-1 minHeight=-1}
+      taskAffinity=1010189:com.android.car.mapsplaceholder
+      mActivityComponent=com.android.car.mapsplaceholder/.MapsPlaceholderActivity
+      baseDir=/system/app/CarMapsPlaceholder/CarMapsPlaceholder.apk
+      dataDir=/data/user/10/com.android.car.mapsplaceholder
+      stateNotNeeded=false componentSpecified=true mActivityType=standard
+      compat={120dpi always-compat} theme=0x7f090000
+      mLastReportedConfigurations:
+        mGlobalConfig={1.0 310mcc260mnc [en_US] ldltr sw800dp w1008dp h628dp 120dpi lrg land car finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(312, 57 - 1068, 528) mAppBounds=Rect(312, 57 - 1068, 528) mMaxBounds=Rect(0, 0 - 1080, 600) mDisplayRotation=ROTATION_0 mWindowingMode=multi-window mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.69 fontWeightAdjustment=0}
+        mOverrideConfig={1.0 310mcc260mnc [en_US] ldltr sw800dp w1008dp h628dp 120dpi lrg land car finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(312, 57 - 1068, 528) mAppBounds=Rect(312, 57 - 1068, 528) mMaxBounds=Rect(0, 0 - 1080, 600) mDisplayRotation=ROTATION_0 mWindowingMode=multi-window mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.3 fontWeightAdjustment=0}
+      mLastReportedActivityWindowInfo=ActivityWindowInfo{isEmbedded=false, taskBounds=Rect(312, 57 - 1068, 528), taskFragmentBounds=Rect(312, 57 - 1068, 528)}
+      CurrentConfiguration={1.0 310mcc260mnc [en_US] ldltr sw800dp w1008dp h628dp 120dpi lrg land car finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(312, 57 - 1068, 528) mAppBounds=Rect(312, 57 - 1068, 528) mMaxBounds=Rect(0, 0 - 1080, 600) mDisplayRotation=ROTATION_0 mWindowingMode=multi-window mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.11 fontWeightAdjustment=0}
+      RequestedOverrideConfiguration={0.0 ?mcc0mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mMaxBounds=Rect(0, 0 - 0, 0) mDisplayRotation=undefined mWindowingMode=undefined mActivityType=standard mAlwaysOnTop=undefined mRotation=undefined} ?fontWeightAdjustment}
+      taskDescription: label="null" icon=null iconResource=/0 iconFilename=null primaryColor=fff5f5f5
+        backgroundColor=fffafafa statusBarColor=ff218c48 navigationBarColor=808080
+       backgroundColorFloating=ffffffff
+      launchFailed=false launchCount=0 lastLaunchTime=-54s850ms
+      launchCookie=android.os.BinderProxy@670a094
+      mHaveState=true mIcicle=Bundle[mParcelledData.dataSize=344]
+      state=STOPPED delayedResume=false finishing=false
+      keysPaused=false inHistory=true idle=true
+      occludesParent=true noDisplay=false immersive=false launchMode=2
+      mActivityType=standard
+      mImeInsetsFrozenUntilStartInput=true
+      null SafeRegionBounds
+      windows=[Window{90380f5 u10 com.android.car.mapsplaceholder/com.android.car.mapsplaceholder.MapsPlaceholderActivity}]
+      windowType=2
+      mOccludesParent=true
+      overrideOrientation=SCREEN_ORIENTATION_UNSPECIFIED
+      requestedOrientation=SCREEN_ORIENTATION_UNSPECIFIED
+      mVisibleRequested=false mVisible=false mClientVisible=false reportedDrawn=false reportedVisible=false
+      mAppStopped=true
+      mNumInterestingWindows=1 mNumDrawnWindows=1 allDrawn=true lastAllDrawn=false)
+      nowVisible=false lastVisibleTime=-27s659ms
+      resizeMode=RESIZE_MODE_RESIZEABLE
+      mLastReportedMultiWindowMode=true mLastReportedPictureInPictureMode=false
+      supportsSizeChanges=SIZE_CHANGES_UNSUPPORTED_METADATA
+      configChanges=0x3
+      neverSandboxDisplayApis=false
+      alwaysSandboxDisplayApis=false
+      isTransparentPolicyRunning=false
+      areBoundsLetterboxed=false
+      isLetterboxRunning=false
+
+  * Task{6feeadc #1 type=home isResizeable=true minWidth=-1 minHeight=-1 U=0 visible=false visibleRequested=false mode=fullscreen translucent=false sz=1}
+    * Task{220f01e #1000019 type=home A=1010163:com.android.car.carlauncher isResizeable=false minWidth=-1 minHeight=-1 U=10 rootTaskId=1 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+      mLastPausedActivity: ActivityRecord{98fec59 u10 com.android.car.carlauncher/.CarLauncher t1000019}
+      mLastNonFullscreenBounds=Rect(447, 77 - 634, 508)
+      isSleeping=false
+      * Hist  #0: ActivityRecord{98fec59 u10 com.android.car.carlauncher/.CarLauncher t1000019}
+        packageName=com.android.car.carlauncher processName=com.android.car.carlauncher
+        launchedFromUid=0 launchedFromPackage=null launchedFromFeature=null userId=10
+        app=ProcessRecord{50f8133 9146:com.android.car.carlauncher/u10a163}
+        Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.android.car.carlauncher/.CarLauncher (has extras) }
+        rootOfTask=true task=Task{220f01e #1000019 type=home A=1010163:com.android.car.carlauncher isResizeable=false minWidth=-1 minHeight=-1}
+        taskAffinity=1010163:com.android.car.carlauncher
+        mActivityComponent=com.android.car.carlauncher/.CarLauncher
+        baseDir=/system/priv-app/GASCarLauncher/GASCarLauncher.apk
+        dataDir=/data/user/10/com.android.car.carlauncher
+        stateNotNeeded=true componentSpecified=true mActivityType=home
+        compat={120dpi always-compat} theme=0x7f1202e0
+        mLastReportedConfigurations:
+          mGlobalConfig={1.0 310mcc260mnc [en_US] ldltr sw800dp w1440dp h800dp 120dpi xlrg long land car finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 600) mAppBounds=Rect(0, 0 - 1080, 600) mMaxBounds=Rect(0, 0 - 1080, 600) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.12 fontWeightAdjustment=0}
+          mOverrideConfig={1.0 310mcc260mnc [en_US] ldltr sw800dp w1440dp h800dp 120dpi xlrg long land car finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 600) mAppBounds=Rect(0, 0 - 1080, 600) mMaxBounds=Rect(0, 0 - 1080, 600) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=home mAlwaysOnTop=undefined mRotation=ROTATION_0} s.17 fontWeightAdjustment=0}
+        mLastReportedActivityWindowInfo=ActivityWindowInfo{isEmbedded=false, taskBounds=Rect(0, 0 - 1080, 600), taskFragmentBounds=Rect(0, 0 - 1080, 600)}
+        CurrentConfiguration={1.0 310mcc260mnc [en_US] ldltr sw800dp w1440dp h800dp 120dpi xlrg long land car finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 600) mAppBounds=Rect(0, 0 - 1080, 600) mMaxBounds=Rect(0, 0 - 1080, 600) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=home mAlwaysOnTop=undefined mRotation=ROTATION_0} s.19 fontWeightAdjustment=0}
+        RequestedOverrideConfiguration={0.0 ?mcc0mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mMaxBounds=Rect(0, 0 - 0, 0) mDisplayRotation=undefined mWindowingMode=undefined mActivityType=home mAlwaysOnTop=undefined mRotation=undefined} ?fontWeightAdjustment}
+        taskDescription: label="null" icon=null iconResource=/0 iconFilename=null primaryColor=ff91cef5
+          backgroundColor=ff181c1f statusBarColor=ff000000 navigationBarColor=808080
+         backgroundColorFloating=ff181c1f
+        launchFailed=false launchCount=0 lastLaunchTime=-58s429ms
+        mHaveState=true mIcicle=Bundle[mParcelledData.dataSize=15532]
+        state=STOPPED delayedResume=false finishing=false
+        keysPaused=false inHistory=true idle=true
+        occludesParent=true noDisplay=false immersive=false launchMode=2
+        mActivityType=home
+        mImeInsetsFrozenUntilStartInput=true
+        null SafeRegionBounds
+        windows=[Window{5202322 u10 com.android.car.carlauncher/com.android.car.carlauncher.CarLauncher}]
+        windowType=2
+        mOccludesParent=true
+        overrideOrientation=SCREEN_ORIENTATION_UNSPECIFIED
+        requestedOrientation=SCREEN_ORIENTATION_UNSPECIFIED
+        mVisibleRequested=false mVisible=false mClientVisible=false reportedDrawn=false reportedVisible=false
+        mAppStopped=true
+        mNumInterestingWindows=1 mNumDrawnWindows=1 allDrawn=true lastAllDrawn=false)
+        nowVisible=false lastVisibleTime=-27s777ms
+        resizeMode=RESIZE_MODE_UNRESIZEABLE
+        mLastReportedMultiWindowMode=false mLastReportedPictureInPictureMode=false
+        supportsSizeChanges=SIZE_CHANGES_UNSUPPORTED_METADATA
+        configChanges=0x203
+        neverSandboxDisplayApis=false
+        alwaysSandboxDisplayApis=false
+        isTransparentPolicyRunning=false
+        areBoundsLetterboxed=false
+        isLetterboxRunning=false
+
+  Resumed activities in task display areas (from top to bottom):
+    Resumed: ActivityRecord{bf73626 u10 com.example.automediaplayer/.ui.MainActivity t1000048}
+
+Display #2 (activities from top to bottom):
+
+  * Task{6db2ae9 #1000002 type=standard A=1000:com.android.car.cluster.osdouble isResizeable=true minWidth=-1 minHeight=-1 U=0 visible=true visibleRequested=true mode=fullscreen translucent=false sz=1}
+    mLastPausedActivity: ActivityRecord{be44e21 u0 com.android.car.cluster.osdouble/.ClusterOsDoubleActivity t1000002}
+    mLastNonFullscreenBounds=Rect(88, 132 - 440, 660)
+    isSleeping=false
+    topResumedActivity=ActivityRecord{be44e21 u0 com.android.car.cluster.osdouble/.ClusterOsDoubleActivity t1000002}
+    * Hist  #0: ActivityRecord{be44e21 u0 com.android.car.cluster.osdouble/.ClusterOsDoubleActivity t1000002}
+      packageName=com.android.car.cluster.osdouble processName=com.android.car.cluster.osdouble
+      launchedFromUid=1000 launchedFromPackage=com.android.car.cluster.osdouble launchedFromFeature=null userId=0
+      app=ProcessRecord{b6c70a 1087:com.android.car.cluster.osdouble/1000}
+      Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10800000 cmp=com.android.car.cluster.osdouble/.ClusterOsDoubleActivity }
+      rootOfTask=true task=Task{6db2ae9 #1000002 type=standard A=1000:com.android.car.cluster.osdouble isResizeable=true minWidth=-1 minHeight=-1}
+      taskAffinity=1000:com.android.car.cluster.osdouble
+      mActivityComponent=com.android.car.cluster.osdouble/.ClusterOsDoubleActivity
+      baseDir=/system/app/ClusterOsDouble/ClusterOsDouble.apk
+      dataDir=/data/user/0/com.android.car.cluster.osdouble
+      stateNotNeeded=false componentSpecified=true mActivityType=standard
+      compat={120dpi always-compat} theme=0x103000a
+      mLastReportedConfigurations:
+        mGlobalConfig={1.0 310mcc260mnc [en_US] ldltr sw800dp w1440dp h800dp 120dpi xlrg long land car finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 600) mAppBounds=Rect(0, 0 - 1080, 600) mMaxBounds=Rect(0, 0 - 1080, 600) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.55 fontWeightAdjustment=0}
+        mOverrideConfig={0.0 ?mcc0mnc ?localeList ?layoutDir sw528dp w528dp h792dp 160dpi lrg port ?uimode ?night finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 528, 792) mAppBounds=Rect(0, 0 - 528, 792) mMaxBounds=Rect(0, 0 - 528, 792) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.4 ?fontWeightAdjustment}
+      mLastReportedActivityWindowInfo=ActivityWindowInfo{isEmbedded=false, taskBounds=Rect(0, 0 - 528, 792), taskFragmentBounds=Rect(0, 0 - 528, 792)}
+      CurrentConfiguration={1.0 310mcc260mnc [en_US] ldltr sw528dp w528dp h792dp 160dpi lrg port car finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 528, 792) mAppBounds=Rect(0, 0 - 528, 792) mMaxBounds=Rect(0, 0 - 528, 792) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.5 fontWeightAdjustment=0}
+      RequestedOverrideConfiguration={0.0 ?mcc0mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mMaxBounds=Rect(0, 0 - 0, 0) mDisplayRotation=undefined mWindowingMode=undefined mActivityType=standard mAlwaysOnTop=undefined mRotation=undefined} ?fontWeightAdjustment}
+      taskDescription: label="null" icon=null iconResource=/0 iconFilename=null primaryColor=ff222222
+        backgroundColor=ff000000 statusBarColor=ff000000 navigationBarColor=808080
+       backgroundColorFloating=ff000000
+      launchFailed=false launchCount=0 lastLaunchTime=-37m33s415ms
+      mHaveState=false mIcicle=null
+      state=RESUMED delayedResume=false finishing=false
+      keysPaused=false inHistory=true idle=true
+      occludesParent=true noDisplay=false immersive=false launchMode=0
+      mActivityType=standard
+      mImeInsetsFrozenUntilStartInput=true
+      null SafeRegionBounds
+      windows=[Window{36cd95 u0 com.android.car.cluster.osdouble/com.android.car.cluster.osdouble.ClusterOsDoubleActivity}]
+      windowType=2
+      mOccludesParent=true
+      overrideOrientation=SCREEN_ORIENTATION_NOSENSOR
+      requestedOrientation=SCREEN_ORIENTATION_NOSENSOR
+      mVisibleRequested=true mVisible=true mClientVisible=true reportedDrawn=true reportedVisible=true
+      mNumInterestingWindows=1 mNumDrawnWindows=1 allDrawn=true lastAllDrawn=false)
+      startingData=null firstWindowDrawn=true mIsExiting=false
+      nowVisible=true lastVisibleTime=-4m44s951ms
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      mLastReportedMultiWindowMode=false mLastReportedPictureInPictureMode=false
+      supportsSizeChanges=SIZE_CHANGES_UNSUPPORTED_METADATA
+      configChanges=0x203
+      neverSandboxDisplayApis=false
+      alwaysSandboxDisplayApis=false
+      isTransparentPolicyRunning=false
+      areBoundsLetterboxed=false
+      isLetterboxRunning=false
+
+  Resumed activities in task display areas (from top to bottom):
+    Resumed: ActivityRecord{be44e21 u0 com.android.car.cluster.osdouble/.ClusterOsDoubleActivity t1000002}
+
+Display #3 (activities from top to bottom):
+
+  * Task{fe0566c #1000043 type=standard A=10171:com.android.car.cluster.home isResizeable=true minWidth=-1 minHeight=-1 U=0 visible=true visibleRequested=true mode=fullscreen translucent=false sz=1}
+    mLastNonFullscreenBounds=Rect(63, 82 - 465, 610)
+    isSleeping=false
+    topResumedActivity=ActivityRecord{b5ae31f u0 com.android.car.cluster.home/.ClusterHomeActivity t1000043}
+    * Hist  #0: ActivityRecord{b5ae31f u0 com.android.car.cluster.home/.ClusterHomeActivity t1000043}
+      packageName=com.android.car.cluster.home processName=com.android.car.cluster.home
+      launchedFromUid=1000 launchedFromPackage=com.android.car launchedFromFeature=null userId=0
+      app=ProcessRecord{dfa385f 9466:com.android.car.cluster.home/u0a171}
+      Intent { act=android.intent.action.MAIN flg=0x10800000 cmp=com.android.car.cluster.home/.ClusterHomeActivity }
+      rootOfTask=true task=Task{fe0566c #1000043 type=standard A=10171:com.android.car.cluster.home isResizeable=true minWidth=-1 minHeight=-1}
+      taskAffinity=10171:com.android.car.cluster.home
+      mActivityComponent=com.android.car.cluster.home/.ClusterHomeActivity
+      baseDir=/system/priv-app/ClusterHomeSample/ClusterHomeSample.apk
+      dataDir=/data/user/0/com.android.car.cluster.home
+      stateNotNeeded=false componentSpecified=true mActivityType=standard
+      compat={120dpi always-compat} theme=0x103000a
+      mLastReportedConfigurations:
+        mGlobalConfig={1.0 310mcc260mnc [en_US] ldltr sw528dp w528dp h692dp 160dpi lrg port car finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 528, 692) mAppBounds=Rect(0, 0 - 528, 692) mMaxBounds=Rect(0, 0 - 528, 692) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.66 fontWeightAdjustment=0}
+        mOverrideConfig={0.0 ?mcc0mnc ?localeList ?layoutDir sw528dp w528dp h692dp 160dpi lrg port ?uimode ?night finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 528, 692) mAppBounds=Rect(0, 0 - 528, 692) mMaxBounds=Rect(0, 0 - 528, 692) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.4 ?fontWeightAdjustment}
+      mLastReportedActivityWindowInfo=ActivityWindowInfo{isEmbedded=false, taskBounds=Rect(0, 0 - 528, 692), taskFragmentBounds=Rect(0, 0 - 528, 692)}
+      CurrentConfiguration={1.0 310mcc260mnc [en_US] ldltr sw528dp w528dp h692dp 160dpi lrg port car finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 528, 692) mAppBounds=Rect(0, 0 - 528, 692) mMaxBounds=Rect(0, 0 - 528, 692) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.4 fontWeightAdjustment=0}
+      RequestedOverrideConfiguration={0.0 ?mcc0mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mMaxBounds=Rect(0, 0 - 0, 0) mDisplayRotation=undefined mWindowingMode=undefined mActivityType=standard mAlwaysOnTop=undefined mRotation=undefined} ?fontWeightAdjustment}
+      taskDescription: label="null" icon=null iconResource=/0 iconFilename=null primaryColor=ff222222
+        backgroundColor=ff000000 statusBarColor=ff000000 navigationBarColor=808080
+       backgroundColorFloating=ff000000
+      launchFailed=false launchCount=1 lastLaunchTime=-4m45s426ms
+      mHaveState=false mIcicle=null
+      state=RESUMED delayedResume=false finishing=false
+      keysPaused=false inHistory=true idle=true
+      occludesParent=true noDisplay=false immersive=false launchMode=2
+      mActivityType=standard
+      mImeInsetsFrozenUntilStartInput=false
+      null SafeRegionBounds
+      windows=[Window{9bc6d9d u0 com.android.car.cluster.home/com.android.car.cluster.home.ClusterHomeActivity}]
+      windowType=2
+      mOccludesParent=true
+      overrideOrientation=SCREEN_ORIENTATION_NOSENSOR
+      requestedOrientation=SCREEN_ORIENTATION_NOSENSOR
+      mVisibleRequested=true mVisible=true mClientVisible=true reportedDrawn=true reportedVisible=true
+      mNumInterestingWindows=1 mNumDrawnWindows=1 allDrawn=true lastAllDrawn=false)
+      startingData=null firstWindowDrawn=true mIsExiting=false
+      nowVisible=true lastVisibleTime=-4m44s951ms
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      mLastReportedMultiWindowMode=false mLastReportedPictureInPictureMode=false
+      supportsSizeChanges=SIZE_CHANGES_UNSUPPORTED_METADATA
+      configChanges=0x203
+      neverSandboxDisplayApis=false
+      alwaysSandboxDisplayApis=false
+      isTransparentPolicyRunning=false
+      areBoundsLetterboxed=false
+      isLetterboxRunning=false
+
+  Resumed activities in task display areas (from top to bottom):
+    Resumed: ActivityRecord{b5ae31f u0 com.android.car.cluster.home/.ClusterHomeActivity t1000043}
+
+  ResumedActivity: ActivityRecord{b4d2232 u10 com.example.automediaplayer/.ui.PassengerActivity t1000052}
+
+ActivityTaskSupervisor state:
+  null SafeRegionBounds
+  topDisplayFocusedRootTask=Task{4b53100 #1000052 type=standard A=1010251:com.example.automediaplayer.passenger isResizeable=true minWidth=-1 minHeight=-1}
+  Display: mDisplayId=9 (organized)
+    init=1280x720 160dpi mMinSizeOfResizeableTaskDp=220 cur=1280x720 app=1280x720 rng=720x720-1280x1280
+    deferred=false mLayoutNeeded=false
+  null SafeRegionBounds
+  overrideConfig={0.0 ?mcc0mnc ?localeList ?layoutDir sw720dp w1280dp h720dp 160dpi xlrg long land ?uimode ?night finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1280, 720) mAppBounds=Rect(0, 0 - 1280, 720) mMaxBounds=Rect(0, 0 - 1280, 720) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} ?fontWeightAdjustment}
+  mLayoutSeq=9
+  mCurrentFocus=Window{5d5cb73 u10 com.example.automediaplayer/com.example.automediaplayer.ui.PassengerActivity}
+  mFocusedApp=ActivityRecord{b4d2232 u10 com.example.automediaplayer/.ui.PassengerActivity t1000052}
+
+  mHoldScreenWindow=Window{5d5cb73 u10 com.example.automediaplayer/com.example.automediaplayer.ui.PassengerActivity}
+  mObscuringWindow=Window{5d5cb73 u10 com.example.automediaplayer/com.example.automediaplayer.ui.PassengerActivity}
+  mLastWakeLockHoldingWindow=Window{5d5cb73 u10 com.example.automediaplayer/com.example.automediaplayer.ui.PassengerActivity}
+  mLastWakeLockObscuringWindow=null
+
+  displayId=9
+  mWallpaperTarget=null
+  mLastWallpaperZoomOut=0.0
+
+  Display areas in top down Z order:
+    * Leaf:36:36
+      null SafeRegionBounds
+    * FullscreenMagnification:33:35
+      null SafeRegionBounds
+      * Leaf:33:35
+        null SafeRegionBounds
+    * Leaf:32:32
+      null SafeRegionBounds
+    * WindowedMagnification:0:31
+      null SafeRegionBounds
+      * FullscreenMagnification:29:31
+        null SafeRegionBounds
+        * Leaf:29:31
+          null SafeRegionBounds
+      * Leaf:28:28
+        null SafeRegionBounds
+      * FullscreenMagnification:26:27
+        null SafeRegionBounds
+        * Leaf:26:27
+          null SafeRegionBounds
+      * Leaf:24:25
+        null SafeRegionBounds
+      * FullscreenMagnification:15:23
+        null SafeRegionBounds
+        * Leaf:15:23
+          null SafeRegionBounds
+      * ImePlaceholder:13:14
+        null SafeRegionBounds
+        * ImeContainer
+          null SafeRegionBounds
+      * FullscreenMagnification:0:12
+        null SafeRegionBounds
+        * Leaf:3:12
+          null SafeRegionBounds
+        * DefaultTaskDisplayArea (organized)
+        * Leaf:0:1
+          null SafeRegionBounds
+
+  Task display areas in top down Z order:
+    TaskDisplayArea DefaultTaskDisplayArea
+      null SafeRegionBounds
+      overrideConfig={0.0 ?mcc0mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mMaxBounds=Rect(0, 0 - 0, 0) mDisplayRotation=undefined mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=undefined} ?fontWeightAdjustment}
+      mPreferredTopFocusableRootTask=Task{4b53100 #1000052 type=standard A=1010251:com.example.automediaplayer.passenger isResizeable=true minWidth=-1 minHeight=-1}
+      mLastFocusedRootTask=Task{4b53100 #1000052 type=standard A=1010251:com.example.automediaplayer.passenger isResizeable=true minWidth=-1 minHeight=-1}
+      Application tokens in top down Z order:
+      * Task{4b53100 #1000052 type=standard A=1010251:com.example.automediaplayer.passenger isResizeable=true minWidth=-1 minHeight=-1 U=10 visible=true visibleRequested=true mode=fullscreen translucent=false sz=1}
+        null SafeRegionBounds
+        bounds=[0,0][1280,720]
+        * ActivityRecord{b4d2232 u10 com.example.automediaplayer/.ui.PassengerActivity t1000052}
+
+  no ScreenRotationAnimation 
+
+
+  PinnedTaskController
+    mIsImeShowing=false
+    mImeHeight=0
+    mMinAspectRatio=0.41841003
+    mMaxAspectRatio=2.39
+
+  DisplayFrames w=1280 h=720 r=0
+
+  DisplayPolicy
+    mCarDockEnablesAccelerometer=true mDeskDockEnablesAccelerometer=true
+    mDockMode=EXTRA_DOCK_STATE_UNDOCKED mLidState=LID_ABSENT
+    mAwake=true mScreenOnEarly=true mScreenOnFully=true
+    mKeyguardDrawComplete=false mWindowManagerDrawComplete=false
+    mHdmiPlugged=false
+    mLastBehavior=DEFAULT
+    mShowingDream=false mDreamingLockscreen=false
+    isKeyguardShowing=false
+    mFocusedWindow=Window{5d5cb73 u10 com.example.automediaplayer/com.example.automediaplayer.ui.PassengerActivity}
+    mTopFullscreenOpaqueWindowState=Window{5d5cb73 u10 com.example.automediaplayer/com.example.automediaplayer.ui.PassengerActivity}
+    mSystemUiControllingWindow=Window{5d5cb73 u10 com.example.automediaplayer/com.example.automediaplayer.ui.PassengerActivity}
+    mLastStatusBarAppearanceRegions=
+    mLastLetterboxDetails=
+    mTopIsFullscreen=false
+    mImeInsetsConsumed=false
+    mForceShowNavigationBarEnabled=false mAllowLockscreenWhenOn=false
+    mAllowsSystemBarRemoteInsetsController=false
+    mDecorInsetsInfo:
+      ROTATION_0={nonDecorInsets=[0,0][0,0], overrideNonDecorInsets=[0,0][0,0], configInsets=[0,0][0,0], overrideConfigInsets=[0,0][0,0], nonDecorFrame=[0,0][1280,720], overrideNonDecorFrame=[0,0][1280,720], configFrame=[0,0][1280,720], overrideConfigFrame=[0,0][1280,720]}
+      ROTATION_90={nonDecorInsets=[0,0][0,0], overrideNonDecorInsets=[0,0][0,0], configInsets=[0,0][0,0], overrideConfigInsets=[0,0][0,0], nonDecorFrame=[0,0][720,1280], overrideNonDecorFrame=[0,0][720,1280], configFrame=[0,0][720,1280], overrideConfigFrame=[0,0][720,1280]}
+      ROTATION_180={nonDecorInsets=[0,0][0,0], overrideNonDecorInsets=[0,0][0,0], configInsets=[0,0][0,0], overrideConfigInsets=[0,0][0,0], nonDecorFrame=[0,0][1280,720], overrideNonDecorFrame=[0,0][1280,720], configFrame=[0,0][1280,720], overrideConfigFrame=[0,0][1280,720]}
+      ROTATION_270={nonDecorInsets=[0,0][0,0], overrideNonDecorInsets=[0,0][0,0], configInsets=[0,0][0,0], overrideConfigInsets=[0,0][0,0], nonDecorFrame=[0,0][720,1280], overrideNonDecorFrame=[0,0][720,1280], configFrame=[0,0][720,1280], overrideConfigFrame=[0,0][720,1280]}
+    SystemGestures:
+      mDisplayCutoutTouchableRegionSize=0
+      mSwipeStartThreshold=Rect(39, 39 - 39, 39)
+      mSwipeDistanceThreshold=18
+
+  DisplayRotation
+    mCurrentAppOrientation=SCREEN_ORIENTATION_UNSPECIFIED
+    mLastOrientation=-1
+    mRotation=0 mDeferredRotationPauseCount=0
+    mLandscapeRotation=ROTATION_0 mSeascapeRotation=ROTATION_180
+    mPortraitRotation=ROTATION_270 mUpsideDownRotation=ROTATION_90
+    mSupportAutoRotation=true
+
+    mCarDockRotation=-1 mDeskDockRotation=-1
+    mUserRotationMode=USER_ROTATION_FREE mUserRotation=ROTATION_0 mCameraRotationMode=0 mAllowAllRotations=unknown
+    mDemoHdmiRotation=ROTATION_0 mDemoHdmiRotationLock=false mUndockedHdmiRotation=-1
+    mLidOpenRotation=-1
+    mFixedToUserRotation=true
+
+
+  WindowInsetsStateController
+    InsetsState
+      mDisplayFrame=Rect(0, 0 - 1280, 720)
+      mDisplayCutout=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]} cutoutPathParserInfo={CutoutPathParserInfo{displayWidth=0 displayHeight=0 physicalDisplayWidth=0 physicalDisplayHeight=0 density={0.0} cutoutSpec={} rotation={0} scale={0.0} physicalPixelDisplaySizeRatio={0.0}}} sideOverrides=null}
+      mRoundedCorners=RoundedCorners{[RoundedCorner{position=TopLeft, radius=0, center=Point(0, 0)}, RoundedCorner{position=TopRight, radius=0, center=Point(0, 0)}, RoundedCorner{position=BottomRight, radius=0, center=Point(0, 0)}, RoundedCorner{position=BottomLeft, radius=0, center=Point(0, 0)}]}
+      mRoundedCornerFrame=Rect(0, 0 - 0, 0)
+      mPrivacyIndicatorBounds=PrivacyIndicatorBounds {static bounds=null rotation=0}
+      mDisplayShape=DisplayShape{ spec=-1507169495 displayWidth=1280 displayHeight=720 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}
+        InsetsSource id=3 type=ime frame=[0,0][0,0] visible=false flags= sideHint=NONE boundingRects=null
+    Control map:
+      none    InsetsSourceProviders:
+      ImeInsetsSourceProvider
+        mSource=InsetsSource id=3 type=ime frame=[0,0][0,0] visible=false flags= sideHint=NONE boundingRects=null
+        mSourceFrame=Rect(0, 0 - 0, 0)
+        mInsetsHint=Insets{left=0, top=0, right=0, bottom=0} stale
+        mIsLeashReadyForDispatching=false mHasPendingPosition=false
+        mPendingControlTarget=com.android.server.wm.DisplayContent$RemoteInsetsControlTarget@8f09797
+        mImeShowing=false        showImePostLayout not scheduled, mImeRequester=null
+
+  InsetsPolicy
+    status: WINDOW_STATE_SHOWING
+    nav: WINDOW_STATE_SHOWING
+
+  Display: mDisplayId=0 (organized)
+    init=1080x600 120dpi mMinSizeOfResizeableTaskDp=220 cur=1080x600 app=1080x600 rng=600x600-1080x1080
+    deferred=false mLayoutNeeded=false
+  null SafeRegionBounds
+  mSetIgnoreOrientationRequest=true
+  overrideConfig={1.0 310mcc260mnc [en_US] ldltr sw800dp w1440dp h800dp 120dpi xlrg long land car finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 600) mAppBounds=Rect(0, 0 - 1080, 600) mMaxBounds=Rect(0, 0 - 1080, 600) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.12 fontWeightAdjustment=0}
+  mLayoutSeq=912
+  mCurrentFocus=Window{b383558 u10 com.example.automediaplayer/com.example.automediaplayer.ui.MainActivity}
+  mFocusedApp=ActivityRecord{bf73626 u10 com.example.automediaplayer/.ui.MainActivity t1000048}
+
+  mHoldScreenWindow=Window{b383558 u10 com.example.automediaplayer/com.example.automediaplayer.ui.MainActivity}
+  mObscuringWindow=Window{b383558 u10 com.example.automediaplayer/com.example.automediaplayer.ui.MainActivity}
+  mLastWakeLockHoldingWindow=Window{b383558 u10 com.example.automediaplayer/com.example.automediaplayer.ui.MainActivity}
+  mLastWakeLockObscuringWindow=null
+
+  displayId=0
+  mWallpaperTarget=null
+  mLastWallpaperZoomOut=0.0
+
+  Display areas in top down Z order:
+    * Leaf:36:36
+      null SafeRegionBounds
+    * HideDisplayCutout:32:35
+      null SafeRegionBounds
+      * OneHanded:34:35
+        null SafeRegionBounds
+        * FullscreenMagnification:34:35
+          null SafeRegionBounds
+          * Leaf:34:35
+            null SafeRegionBounds
+      * FullscreenMagnification:33:33
+        null SafeRegionBounds
+        * Leaf:33:33
+          null SafeRegionBounds
+      * OneHanded:32:32
+        null SafeRegionBounds
+        * Leaf:32:32
+          null SafeRegionBounds
+    * WindowedMagnification:0:31
+      null SafeRegionBounds
+      * HideDisplayCutout:26:31
+        null SafeRegionBounds
+        * OneHanded:26:31
+          null SafeRegionBounds
+          * FullscreenMagnification:29:31
+            null SafeRegionBounds
+            * Leaf:29:31
+              null SafeRegionBounds
+          * Leaf:28:28
+            null SafeRegionBounds
+          * FullscreenMagnification:26:27
+            null SafeRegionBounds
+            * Leaf:26:27
+              null SafeRegionBounds
+      * Leaf:24:25
+        null SafeRegionBounds
+      * HideDisplayCutout:18:23
+        null SafeRegionBounds
+        * OneHanded:18:23
+          null SafeRegionBounds
+          * FullscreenMagnification:18:23
+            null SafeRegionBounds
+            * Leaf:18:23
+              null SafeRegionBounds
+      * OneHanded:17:17
+        null SafeRegionBounds
+        * FullscreenMagnification:17:17
+          null SafeRegionBounds
+          * Leaf:17:17
+            null SafeRegionBounds
+      * HideDisplayCutout:16:16
+        null SafeRegionBounds
+        * OneHanded:16:16
+          null SafeRegionBounds
+          * FullscreenMagnification:16:16
+            null SafeRegionBounds
+            * Leaf:16:16
+              null SafeRegionBounds
+      * OneHanded:15:15
+        null SafeRegionBounds
+        * FullscreenMagnification:15:15
+          null SafeRegionBounds
+          * Leaf:15:15
+            null SafeRegionBounds
+      * HideDisplayCutout:0:14
+        null SafeRegionBounds
+        * OneHanded:0:14
+          null SafeRegionBounds
+          * ImePlaceholder:13:14
+            null SafeRegionBounds
+            * ImeContainer
+              null SafeRegionBounds
+          * FullscreenMagnification:0:12
+            null SafeRegionBounds
+            * Leaf:3:12
+              null SafeRegionBounds
+            * DefaultTaskDisplayArea (organized)
+            * Leaf:0:1
+              null SafeRegionBounds
+
+  Task display areas in top down Z order:
+    TaskDisplayArea DefaultTaskDisplayArea
+      null SafeRegionBounds
+      overrideConfig={0.0 ?mcc0mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mMaxBounds=Rect(0, 0 - 0, 0) mDisplayRotation=undefined mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=undefined} ?fontWeightAdjustment}
+      mPreferredTopFocusableRootTask=Task{225d267 #1000048 type=standard A=1010251:com.example.automediaplayer isResizeable=true minWidth=-1 minHeight=-1}
+      mLastFocusedRootTask=Task{225d267 #1000048 type=standard A=1010251:com.example.automediaplayer isResizeable=true minWidth=-1 minHeight=-1}
+      Application tokens in top down Z order:
+      * Task{225d267 #1000048 type=standard A=1010251:com.example.automediaplayer isResizeable=true minWidth=-1 minHeight=-1 U=10 visible=true visibleRequested=true mode=fullscreen translucent=false sz=1}
+        null SafeRegionBounds
+        bounds=[0,0][1080,600]
+        * ActivityRecord{bf73626 u10 com.example.automediaplayer/.ui.MainActivity t1000048}
+      * Task{3a72e61 #1000046 type=standard A=1010189:com.android.car.mapsplaceholder isResizeable=true minWidth=-1 minHeight=-1 U=10 visible=false visibleRequested=false mode=multi-window translucent=true sz=1}
+        null SafeRegionBounds
+        bounds=[312,57][1068,528]
+        * ActivityRecord{718fdc8 u10 com.android.car.mapsplaceholder/.MapsPlaceholderActivity t1000046}
+      * Task{6feeadc #1 type=home isResizeable=true minWidth=-1 minHeight=-1 U=0 visible=false visibleRequested=false mode=fullscreen translucent=false sz=1}
+        null SafeRegionBounds
+        bounds=[0,0][1080,600]
+        * Task{220f01e #1000019 type=home A=1010163:com.android.car.carlauncher isResizeable=false minWidth=-1 minHeight=-1 U=10 rootTaskId=1 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+          null SafeRegionBounds
+          bounds=[0,0][1080,600]
+          * ActivityRecord{98fec59 u10 com.android.car.carlauncher/.CarLauncher t1000019}
+
+  no ScreenRotationAnimation 
+
+  rootHomeTask=Task=1
+
+  PinnedTaskController
+    mIsImeShowing=false
+    mImeHeight=0
+    mMinAspectRatio=0.41841003
+    mMaxAspectRatio=2.39
+
+  DisplayFrames w=1080 h=600 r=0
+
+  DisplayPolicy
+    mCarDockEnablesAccelerometer=true mDeskDockEnablesAccelerometer=true
+    mDockMode=EXTRA_DOCK_STATE_UNDOCKED mLidState=LID_OPEN
+    mAwake=true mScreenOnEarly=true mScreenOnFully=true
+    mKeyguardDrawComplete=true mWindowManagerDrawComplete=true
+    mHdmiPlugged=false
+    mLastBehavior=DEFAULT
+    mShowingDream=false mDreamingLockscreen=false
+    mExpandedPanel=Window{35e4b1b u0 SystemUIOverlayWindow}
+    isKeyguardShowing=false
+    mTopGestureHost=Window{d1da06e u0 TopCarSystemBar}
+    mBottomGestureHost=Window{dfd8988 u0 BottomCarSystemBar}
+    mFocusedWindow=Window{b383558 u10 com.example.automediaplayer/com.example.automediaplayer.ui.MainActivity}
+    mTopFullscreenOpaqueWindowState=Window{b383558 u10 com.example.automediaplayer/com.example.automediaplayer.ui.MainActivity}
+    mSystemUiControllingWindow=Window{b383558 u10 com.example.automediaplayer/com.example.automediaplayer.ui.MainActivity}
+    mSystemBarColorApps={ActivityRecord{bf73626 u10 com.example.automediaplayer/.ui.MainActivity t1000048}}
+    mNavBarColorWindowCandidate=Window{b383558 u10 com.example.automediaplayer/com.example.automediaplayer.ui.MainActivity}
+    mNavBarBackgroundWindowCandidate=Window{b383558 u10 com.example.automediaplayer/com.example.automediaplayer.ui.MainActivity}
+    mLastStatusBarAppearanceRegions=
+    mLastLetterboxDetails=
+    mTopIsFullscreen=false
+    mImeInsetsConsumed=false
+    mForceShowNavigationBarEnabled=false mAllowLockscreenWhenOn=false
+    mAllowsSystemBarRemoteInsetsController=false
+    mDecorInsetsInfo:
+      ROTATION_0={nonDecorInsets=[0,0][0,0], overrideNonDecorInsets=[0,0][0,72], configInsets=[0,0][0,0], overrideConfigInsets=[0,57][0,72], nonDecorFrame=[0,0][1080,600], overrideNonDecorFrame=[0,0][1080,528], configFrame=[0,0][1080,600], overrideConfigFrame=[0,57][1080,528]}
+      ROTATION_90={nonDecorInsets=[0,0][0,0], overrideNonDecorInsets=[0,0][0,72], configInsets=[0,0][0,0], overrideConfigInsets=[0,57][0,72], nonDecorFrame=[0,0][600,1080], overrideNonDecorFrame=[0,0][600,1008], configFrame=[0,0][600,1080], overrideConfigFrame=[0,57][600,1008]}
+      ROTATION_180={nonDecorInsets=[0,0][0,0], overrideNonDecorInsets=[0,0][0,72], configInsets=[0,0][0,0], overrideConfigInsets=[0,57][0,72], nonDecorFrame=[0,0][1080,600], overrideNonDecorFrame=[0,0][1080,528], configFrame=[0,0][1080,600], overrideConfigFrame=[0,57][1080,528]}
+      ROTATION_270={nonDecorInsets=[0,0][0,0], overrideNonDecorInsets=[0,0][0,72], configInsets=[0,0][0,0], overrideConfigInsets=[0,57][0,72], nonDecorFrame=[0,0][600,1080], overrideNonDecorFrame=[0,0][600,1008], configFrame=[0,0][600,1080], overrideConfigFrame=[0,57][600,1008]}
+    SystemGestures:
+      mDisplayCutoutTouchableRegionSize=0
+      mSwipeStartThreshold=Rect(39, 39 - 39, 39)
+      mSwipeDistanceThreshold=18
+
+  DisplayRotation
+    mCurrentAppOrientation=SCREEN_ORIENTATION_UNSPECIFIED
+    mLastOrientation=-1
+    mRotation=0 mDeferredRotationPauseCount=0
+    mLandscapeRotation=ROTATION_0 mSeascapeRotation=ROTATION_180
+    mPortraitRotation=ROTATION_270 mUpsideDownRotation=ROTATION_90
+    mSupportAutoRotation=true
+    WindowOrientationListener
+      mEnabled=false
+      mCurrentRotation=ROTATION_0
+      mSensorType=null
+      mSensor={Sensor name="Goldfish 3-axis Accelerometer", vendor="The Android Open Source Project", version=1, type=1, maxRange=39.300102, resolution=2.480159E-4, power=3.0, minDelay=10000}
+      mRate=2
+      AccelSensorJudge
+        mProposedRotation=0
+        mPredictedRotation=0
+        mLastFilteredX=0.0
+        mLastFilteredY=0.0
+        mLastFilteredZ=0.0
+        mLastFilteredTimestampNanos=0 (2265639.5ms ago)
+        mTiltHistory={last: 0.0}
+        mFlat=false
+        mSwinging=false
+        mAccelerating=false
+        mOverhead=false
+        mTouched=false
+        mTiltToleranceConfig=[[-25, 70], [-25, 65], [-25, 60], [-25, 65]]
+
+    mCarDockRotation=-1 mDeskDockRotation=-1
+    mUserRotationMode=USER_ROTATION_LOCKED mUserRotation=ROTATION_0 mCameraRotationMode=0 mAllowAllRotations=unknown
+    mDemoHdmiRotation=ROTATION_0 mDemoHdmiRotationLock=false mUndockedHdmiRotation=-1
+    mLidOpenRotation=-1
+    mFixedToUserRotation=true
+
+    RotationLockHistory
+      11-10 14:48:37.642: mode=USER_ROTATION_LOCKED, rotation=ROTATION_0, caller=UiAutomationConnection#restoreRotationStateLocked
+      11-10 14:57:31.624: mode=USER_ROTATION_LOCKED, rotation=ROTATION_0, caller=UiAutomationConnection#restoreRotationStateLocked
+      11-10 14:58:13.824: mode=USER_ROTATION_LOCKED, rotation=ROTATION_0, caller=UiAutomationConnection#restoreRotationStateLocked
+
+
+  WindowInsetsStateController
+    InsetsState
+      mDisplayFrame=Rect(0, 0 - 1080, 600)
+      mDisplayCutout=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]} cutoutPathParserInfo={CutoutPathParserInfo{displayWidth=0 displayHeight=0 physicalDisplayWidth=0 physicalDisplayHeight=0 density={0.0} cutoutSpec={} rotation={0} scale={0.0} physicalPixelDisplaySizeRatio={0.0}}} sideOverrides=null}
+      mRoundedCorners=RoundedCorners{[RoundedCorner{position=TopLeft, radius=0, center=Point(0, 0)}, RoundedCorner{position=TopRight, radius=0, center=Point(0, 0)}, RoundedCorner{position=BottomRight, radius=0, center=Point(0, 0)}, RoundedCorner{position=BottomLeft, radius=0, center=Point(0, 0)}]}
+      mRoundedCornerFrame=Rect(0, 0 - 0, 0)
+      mPrivacyIndicatorBounds=PrivacyIndicatorBounds {static bounds=null rotation=0}
+      mDisplayShape=DisplayShape{ spec=-1183218035 displayWidth=1080 displayHeight=600 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}
+        InsetsSource id=b8ea0000 type=statusBars frame=[0,0][1080,57] visible=true flags= sideHint=TOP boundingRects=null
+        InsetsSource id=b8ea0001 type=navigationBars frame=[0,528][1080,600] visible=true flags= sideHint=BOTTOM boundingRects=null
+        InsetsSource id=b8ea0005 type=mandatorySystemGestures frame=[0,0][1080,57] visible=true flags= sideHint=TOP boundingRects=null
+        InsetsSource id=b8ea0025 type=mandatorySystemGestures frame=[0,528][1080,600] visible=true flags= sideHint=BOTTOM boundingRects=null
+        InsetsSource id=3 type=ime frame=[0,0][0,0] visible=false flags= sideHint=NONE boundingRects=null
+    Control map:
+      Window{b383558 u10 com.example.automediaplayer/com.example.automediaplayer.ui.MainActivity}:
+        InsetsSourceControl: {3 mType=ime mSurfacePosition=Point(540, 600) mInsetsHint=Insets{left=0, top=0, right=0, bottom=0}}
+        InsetsSourceControl: {b8ea0000 mType=statusBars initiallyVisible mSurfacePosition=Point(0, 0) mInsetsHint=Insets{left=0, top=57, right=0, bottom=0}}
+        InsetsSourceControl: {b8ea0001 mType=navigationBars initiallyVisible mSurfacePosition=Point(0, 528) mInsetsHint=Insets{left=0, top=0, right=0, bottom=72}}
+    InsetsSourceProviders:
+      ImeInsetsSourceProvider
+        mSource=InsetsSource id=3 type=ime frame=[0,0][0,0] visible=false flags= sideHint=NONE boundingRects=null
+        mSourceFrame=Rect(540, 600 - 540, 600)
+        mControl=InsetsSourceControl mId=3 mType=ime mLeash=Surface(name=Surface(name=e3e0c4a InputMethod)/@0x987a4d8 - animation-leash of insets_animation)/@0xd6b469 mInitiallyVisible=false mSurfacePosition=Point(540, 600) mInsetsHint=Insets{left=0, top=0, right=0, bottom=0} mSkipAnimationOnce=false mImeStatsToken=null
+        mInsetsHint=Insets{left=0, top=0, right=0, bottom=0} stale
+        mIsLeashReadyForDispatching=true mHasPendingPosition=false
+        mWindowContainer=Window{e3e0c4a u10 InputMethod}
+        mAdapter=ControlAdapter mCapturedLeash=Surface(name=Surface(name=e3e0c4a InputMethod)/@0x987a4d8 - animation-leash of insets_animation)/@0xd6b469
+        mControlTarget=Window{b383558 u10 com.example.automediaplayer/com.example.automediaplayer.ui.MainActivity}
+        mImeShowing=false        showImePostLayout not scheduled, mImeRequester=null
+
+      InsetsSourceProvider
+        mSource=InsetsSource id=b8ea0025 type=mandatorySystemGestures frame=[0,528][1080,600] visible=true flags= sideHint=BOTTOM boundingRects=null
+        mSourceFrame=Rect(0, 528 - 1080, 600)
+        mIsLeashReadyForDispatching=false mHasPendingPosition=false
+        mWindowContainer=Window{dfd8988 u0 BottomCarSystemBar}
+      InsetsSourceProvider
+        mSource=InsetsSource id=b8ea0005 type=mandatorySystemGestures frame=[0,0][1080,57] visible=true flags= sideHint=TOP boundingRects=null
+        mSourceFrame=Rect(0, 0 - 1080, 57)
+        mIsLeashReadyForDispatching=false mHasPendingPosition=false
+        mWindowContainer=Window{d1da06e u0 TopCarSystemBar}
+      InsetsSourceProvider
+        mSource=InsetsSource id=b8ea0001 type=navigationBars frame=[0,528][1080,600] visible=true flags= sideHint=BOTTOM boundingRects=null
+        mSourceFrame=Rect(0, 528 - 1080, 600)
+        mControl=InsetsSourceControl mId=b8ea0001 mType=navigationBars mLeash=Surface(name=Surface(name=dfd8988 BottomCarSystemBar)/@0x3e24e60 - animation-leash of insets_animation)/@0x898feee mInitiallyVisible=true mSurfacePosition=Point(0, 528) mInsetsHint=Insets{left=0, top=0, right=0, bottom=72} mSkipAnimationOnce=false mImeStatsToken=null
+        mInsetsHint=Insets{left=0, top=0, right=0, bottom=72}
+        mIsLeashReadyForDispatching=true mHasPendingPosition=false
+        mWindowContainer=Window{dfd8988 u0 BottomCarSystemBar}
+        mAdapter=ControlAdapter mCapturedLeash=Surface(name=Surface(name=dfd8988 BottomCarSystemBar)/@0x3e24e60 - animation-leash of insets_animation)/@0x898feee
+        mControlTarget=Window{b383558 u10 com.example.automediaplayer/com.example.automediaplayer.ui.MainActivity}
+      InsetsSourceProvider
+        mSource=InsetsSource id=b8ea0000 type=statusBars frame=[0,0][1080,57] visible=true flags= sideHint=TOP boundingRects=null
+        mSourceFrame=Rect(0, 0 - 1080, 57)
+        mControl=InsetsSourceControl mId=b8ea0000 mType=statusBars mLeash=Surface(name=Surface(name=d1da06e TopCarSystemBar)/@0x97ccf19 - animation-leash of insets_animation)/@0xe53f8f mInitiallyVisible=true mSurfacePosition=Point(0, 0) mInsetsHint=Insets{left=0, top=57, right=0, bottom=0} mSkipAnimationOnce=false mImeStatsToken=null
+        mInsetsHint=Insets{left=0, top=57, right=0, bottom=0}
+        mIsLeashReadyForDispatching=true mHasPendingPosition=false
+        mWindowContainer=Window{d1da06e u0 TopCarSystemBar}
+        mAdapter=ControlAdapter mCapturedLeash=Surface(name=Surface(name=d1da06e TopCarSystemBar)/@0x97ccf19 - animation-leash of insets_animation)/@0xe53f8f
+        mControlTarget=Window{b383558 u10 com.example.automediaplayer/com.example.automediaplayer.ui.MainActivity}
+  InsetsPolicy
+    status: WINDOW_STATE_SHOWING
+    nav: WINDOW_STATE_SHOWING
+
+  Display: mDisplayId=2 (organized)
+    init=528x792 120dpi mMinSizeOfResizeableTaskDp=220 base=528x792 160dpi cur=528x792 app=528x792 rng=528x528-792x792
+    deferred=false mLayoutNeeded=false
+  null SafeRegionBounds
+  mSetIgnoreOrientationRequest=true
+  overrideConfig={0.0 ?mcc0mnc ?localeList ?layoutDir sw528dp w528dp h792dp 160dpi lrg port ?uimode ?night finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 528, 792) mAppBounds=Rect(0, 0 - 528, 792) mMaxBounds=Rect(0, 0 - 528, 792) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} ?fontWeightAdjustment}
+  mLayoutSeq=14
+  mCurrentFocus=Window{36cd95 u0 com.android.car.cluster.osdouble/com.android.car.cluster.osdouble.ClusterOsDoubleActivity}
+  mFocusedApp=null
+
+  mHoldScreenWindow=null
+  mObscuringWindow=null
+  mLastWakeLockHoldingWindow=null
+  mLastWakeLockObscuringWindow=null
+
+  displayId=2
+  mWallpaperTarget=null
+  mLastWallpaperZoomOut=0.0
+
+  Display areas in top down Z order:
+    * Leaf:36:36
+      null SafeRegionBounds
+    * FullscreenMagnification:33:35
+      null SafeRegionBounds
+      * Leaf:33:35
+        null SafeRegionBounds
+    * Leaf:32:32
+      null SafeRegionBounds
+    * WindowedMagnification:0:31
+      null SafeRegionBounds
+      * FullscreenMagnification:29:31
+        null SafeRegionBounds
+        * Leaf:29:31
+          null SafeRegionBounds
+      * Leaf:28:28
+        null SafeRegionBounds
+      * FullscreenMagnification:26:27
+        null SafeRegionBounds
+        * Leaf:26:27
+          null SafeRegionBounds
+      * Leaf:24:25
+        null SafeRegionBounds
+      * FullscreenMagnification:15:23
+        null SafeRegionBounds
+        * Leaf:15:23
+          null SafeRegionBounds
+      * ImePlaceholder:13:14
+        null SafeRegionBounds
+        * ImeContainer
+          null SafeRegionBounds
+      * FullscreenMagnification:0:12
+        null SafeRegionBounds
+        * Leaf:3:12
+          null SafeRegionBounds
+        * DefaultTaskDisplayArea (organized)
+        * Leaf:0:1
+          null SafeRegionBounds
+
+  Task display areas in top down Z order:
+    TaskDisplayArea DefaultTaskDisplayArea
+      null SafeRegionBounds
+      overrideConfig={0.0 ?mcc0mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mMaxBounds=Rect(0, 0 - 0, 0) mDisplayRotation=undefined mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=undefined} ?fontWeightAdjustment}
+      mPreferredTopFocusableRootTask=Task{6db2ae9 #1000002 type=standard A=1000:com.android.car.cluster.osdouble isResizeable=true minWidth=-1 minHeight=-1}
+      mLastFocusedRootTask=Task{6db2ae9 #1000002 type=standard A=1000:com.android.car.cluster.osdouble isResizeable=true minWidth=-1 minHeight=-1}
+      Application tokens in top down Z order:
+      * Task{6db2ae9 #1000002 type=standard A=1000:com.android.car.cluster.osdouble isResizeable=true minWidth=-1 minHeight=-1 U=0 visible=true visibleRequested=true mode=fullscreen translucent=false sz=1}
+        null SafeRegionBounds
+        bounds=[0,0][528,792]
+        * ActivityRecord{be44e21 u0 com.android.car.cluster.osdouble/.ClusterOsDoubleActivity t1000002}
+
+  no ScreenRotationAnimation 
+
+
+  PinnedTaskController
+    mIsImeShowing=false
+    mImeHeight=0
+    mMinAspectRatio=0.41841003
+    mMaxAspectRatio=2.39
+
+  DisplayFrames w=528 h=792 r=0
+
+  DisplayPolicy
+    mCarDockEnablesAccelerometer=true mDeskDockEnablesAccelerometer=true
+    mDockMode=EXTRA_DOCK_STATE_UNDOCKED mLidState=LID_ABSENT
+    mAwake=true mScreenOnEarly=true mScreenOnFully=true
+    mKeyguardDrawComplete=false mWindowManagerDrawComplete=false
+    mHdmiPlugged=false
+    mLastBehavior=SHOW_TRANSIENT_BARS_BY_SWIPE
+    mShowingDream=false mDreamingLockscreen=false
+    isKeyguardShowing=false
+    mFocusedWindow=Window{36cd95 u0 com.android.car.cluster.osdouble/com.android.car.cluster.osdouble.ClusterOsDoubleActivity}
+    mTopFullscreenOpaqueWindowState=Window{36cd95 u0 com.android.car.cluster.osdouble/com.android.car.cluster.osdouble.ClusterOsDoubleActivity}
+    mSystemUiControllingWindow=Window{36cd95 u0 com.android.car.cluster.osdouble/com.android.car.cluster.osdouble.ClusterOsDoubleActivity}
+    mLastStatusBarAppearanceRegions=
+    mLastLetterboxDetails=
+    mTopIsFullscreen=true
+    mImeInsetsConsumed=false
+    mForceShowNavigationBarEnabled=false mAllowLockscreenWhenOn=false
+    mAllowsSystemBarRemoteInsetsController=false
+    mDecorInsetsInfo:
+      ROTATION_0={nonDecorInsets=[0,0][0,0], overrideNonDecorInsets=[0,0][0,0], configInsets=[0,0][0,0], overrideConfigInsets=[0,0][0,0], nonDecorFrame=[0,0][528,792], overrideNonDecorFrame=[0,0][528,792], configFrame=[0,0][528,792], overrideConfigFrame=[0,0][528,792]}
+      ROTATION_90={nonDecorInsets=[0,0][0,0], overrideNonDecorInsets=[0,0][0,0], configInsets=[0,0][0,0], overrideConfigInsets=[0,0][0,0], nonDecorFrame=[0,0][792,528], overrideNonDecorFrame=[0,0][792,528], configFrame=[0,0][792,528], overrideConfigFrame=[0,0][792,528]}
+      ROTATION_180={nonDecorInsets=[0,0][0,0], overrideNonDecorInsets=[0,0][0,0], configInsets=[0,0][0,0], overrideConfigInsets=[0,0][0,0], nonDecorFrame=[0,0][528,792], overrideNonDecorFrame=[0,0][528,792], configFrame=[0,0][528,792], overrideConfigFrame=[0,0][528,792]}
+      ROTATION_270={nonDecorInsets=[0,0][0,0], overrideNonDecorInsets=[0,0][0,0], configInsets=[0,0][0,0], overrideConfigInsets=[0,0][0,0], nonDecorFrame=[0,0][792,528], overrideNonDecorFrame=[0,0][792,528], configFrame=[0,0][792,528], overrideConfigFrame=[0,0][792,528]}
+    SystemGestures:
+      mDisplayCutoutTouchableRegionSize=0
+      mSwipeStartThreshold=Rect(39, 39 - 39, 39)
+      mSwipeDistanceThreshold=18
+
+  DisplayRotation
+    mCurrentAppOrientation=SCREEN_ORIENTATION_UNSPECIFIED
+    mLastOrientation=-1
+    mRotation=0 mDeferredRotationPauseCount=0
+    mLandscapeRotation=ROTATION_90 mSeascapeRotation=ROTATION_270
+    mPortraitRotation=ROTATION_0 mUpsideDownRotation=ROTATION_180
+    mSupportAutoRotation=true
+
+    mCarDockRotation=-1 mDeskDockRotation=-1
+    mUserRotationMode=USER_ROTATION_FREE mUserRotation=ROTATION_0 mCameraRotationMode=0 mAllowAllRotations=unknown
+    mDemoHdmiRotation=ROTATION_90 mDemoHdmiRotationLock=false mUndockedHdmiRotation=-1
+    mLidOpenRotation=-1
+    mFixedToUserRotation=true
+
+
+  WindowInsetsStateController
+    InsetsState
+      mDisplayFrame=Rect(0, 0 - 528, 792)
+      mDisplayCutout=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]} cutoutPathParserInfo={CutoutPathParserInfo{displayWidth=0 displayHeight=0 physicalDisplayWidth=0 physicalDisplayHeight=0 density={0.0} cutoutSpec={} rotation={0} scale={0.0} physicalPixelDisplaySizeRatio={0.0}}} sideOverrides=null}
+      mRoundedCorners=RoundedCorners{[RoundedCorner{position=TopLeft, radius=0, center=Point(0, 0)}, RoundedCorner{position=TopRight, radius=0, center=Point(0, 0)}, RoundedCorner{position=BottomRight, radius=0, center=Point(0, 0)}, RoundedCorner{position=BottomLeft, radius=0, center=Point(0, 0)}]}
+      mRoundedCornerFrame=Rect(0, 0 - 0, 0)
+      mPrivacyIndicatorBounds=PrivacyIndicatorBounds {static bounds=null rotation=0}
+      mDisplayShape=DisplayShape{ spec=704408891 displayWidth=528 displayHeight=792 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}
+        InsetsSource id=3 type=ime frame=[0,0][0,0] visible=false flags= sideHint=NONE boundingRects=null
+    Control map:
+      none    InsetsSourceProviders:
+      ImeInsetsSourceProvider
+        mSource=InsetsSource id=3 type=ime frame=[0,0][0,0] visible=false flags= sideHint=NONE boundingRects=null
+        mSourceFrame=Rect(0, 0 - 0, 0)
+        mInsetsHint=Insets{left=0, top=0, right=0, bottom=0} stale
+        mIsLeashReadyForDispatching=false mHasPendingPosition=false
+        mImeShowing=false        showImePostLayout not scheduled, mImeRequester=null
+
+  InsetsPolicy
+    status: WINDOW_STATE_HIDDEN
+    nav: WINDOW_STATE_SHOWING
+
+  Display: mDisplayId=3
+    init=528x692 160dpi mMinSizeOfResizeableTaskDp=220 cur=528x692 app=528x692 rng=528x528-692x692
+    deferred=false mLayoutNeeded=false
+  null SafeRegionBounds
+  overrideConfig={0.0 ?mcc0mnc ?localeList ?layoutDir sw528dp w528dp h692dp 160dpi lrg port ?uimode ?night finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 528, 692) mAppBounds=Rect(0, 0 - 528, 692) mMaxBounds=Rect(0, 0 - 528, 692) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} ?fontWeightAdjustment}
+  mLayoutSeq=12
+  mCurrentFocus=null
+  mFocusedApp=null
+
+  mHoldScreenWindow=null
+  mObscuringWindow=Window{9bc6d9d u0 com.android.car.cluster.home/com.android.car.cluster.home.ClusterHomeActivity}
+  mLastWakeLockHoldingWindow=null
+  mLastWakeLockObscuringWindow=null
+
+  displayId=3
+  mWallpaperTarget=null
+  mLastWallpaperZoomOut=0.0
+
+  Display areas in top down Z order:
+    * WindowingLayer:0:36
+      null SafeRegionBounds
+      * Leaf:15:36
+        null SafeRegionBounds
+      * ImeContainer
+        null SafeRegionBounds
+      * Leaf:3:12
+        null SafeRegionBounds
+      * DefaultTaskDisplayArea
+      * Leaf:0:1
+        null SafeRegionBounds
+
+  Task display areas in top down Z order:
+    TaskDisplayArea DefaultTaskDisplayArea
+      null SafeRegionBounds
+      overrideConfig={0.0 ?mcc0mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mMaxBounds=Rect(0, 0 - 0, 0) mDisplayRotation=undefined mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=undefined} ?fontWeightAdjustment}
+      mPreferredTopFocusableRootTask=Task{fe0566c #1000043 type=standard A=10171:com.android.car.cluster.home isResizeable=true minWidth=-1 minHeight=-1}
+      mLastFocusedRootTask=Task{fe0566c #1000043 type=standard A=10171:com.android.car.cluster.home isResizeable=true minWidth=-1 minHeight=-1}
+      Application tokens in top down Z order:
+      * Task{fe0566c #1000043 type=standard A=10171:com.android.car.cluster.home isResizeable=true minWidth=-1 minHeight=-1 U=0 visible=true visibleRequested=true mode=fullscreen translucent=false sz=1}
+        null SafeRegionBounds
+        bounds=[0,0][528,692]
+        * ActivityRecord{b5ae31f u0 com.android.car.cluster.home/.ClusterHomeActivity t1000043}
+
+  no ScreenRotationAnimation 
+
+
+  PinnedTaskController
+    mIsImeShowing=false
+    mImeHeight=0
+    mMinAspectRatio=0.41841003
+    mMaxAspectRatio=2.39
+
+  DisplayFrames w=528 h=692 r=0
+
+  DisplayPolicy
+    mCarDockEnablesAccelerometer=true mDeskDockEnablesAccelerometer=true
+    mDockMode=EXTRA_DOCK_STATE_UNDOCKED mLidState=LID_ABSENT
+    mAwake=true mScreenOnEarly=true mScreenOnFully=true
+    mKeyguardDrawComplete=false mWindowManagerDrawComplete=false
+    mHdmiPlugged=false
+    mLastBehavior=SHOW_TRANSIENT_BARS_BY_SWIPE
+    mShowingDream=false mDreamingLockscreen=false
+    isKeyguardShowing=false
+    mTopFullscreenOpaqueWindowState=Window{9bc6d9d u0 com.android.car.cluster.home/com.android.car.cluster.home.ClusterHomeActivity}
+    mSystemUiControllingWindow=Window{9bc6d9d u0 com.android.car.cluster.home/com.android.car.cluster.home.ClusterHomeActivity}
+    mLastStatusBarAppearanceRegions=
+    mLastLetterboxDetails=
+    mTopIsFullscreen=true
+    mImeInsetsConsumed=false
+    mForceShowNavigationBarEnabled=false mAllowLockscreenWhenOn=false
+    mAllowsSystemBarRemoteInsetsController=false
+    mDecorInsetsInfo:
+      ROTATION_0={nonDecorInsets=[0,0][0,0], overrideNonDecorInsets=[0,0][0,0], configInsets=[0,0][0,0], overrideConfigInsets=[0,0][0,0], nonDecorFrame=[0,0][528,692], overrideNonDecorFrame=[0,0][528,692], configFrame=[0,0][528,692], overrideConfigFrame=[0,0][528,692]}
+      ROTATION_90={nonDecorInsets=[0,0][0,0], overrideNonDecorInsets=[0,0][0,0], configInsets=[0,0][0,0], overrideConfigInsets=[0,0][0,0], nonDecorFrame=[0,0][692,528], overrideNonDecorFrame=[0,0][692,528], configFrame=[0,0][692,528], overrideConfigFrame=[0,0][692,528]}
+      ROTATION_180={nonDecorInsets=[0,0][0,0], overrideNonDecorInsets=[0,0][0,0], configInsets=[0,0][0,0], overrideConfigInsets=[0,0][0,0], nonDecorFrame=[0,0][528,692], overrideNonDecorFrame=[0,0][528,692], configFrame=[0,0][528,692], overrideConfigFrame=[0,0][528,692]}
+      ROTATION_270={nonDecorInsets=[0,0][0,0], overrideNonDecorInsets=[0,0][0,0], configInsets=[0,0][0,0], overrideConfigInsets=[0,0][0,0], nonDecorFrame=[0,0][692,528], overrideNonDecorFrame=[0,0][692,528], configFrame=[0,0][692,528], overrideConfigFrame=[0,0][692,528]}
+    SystemGestures:
+      mDisplayCutoutTouchableRegionSize=0
+      mSwipeStartThreshold=Rect(39, 39 - 39, 39)
+      mSwipeDistanceThreshold=18
+
+  DisplayRotation
+    mCurrentAppOrientation=SCREEN_ORIENTATION_UNSPECIFIED
+    mLastOrientation=-1
+    mRotation=0 mDeferredRotationPauseCount=0
+    mLandscapeRotation=ROTATION_90 mSeascapeRotation=ROTATION_270
+    mPortraitRotation=ROTATION_0 mUpsideDownRotation=ROTATION_180
+    mSupportAutoRotation=true
+
+    mCarDockRotation=-1 mDeskDockRotation=-1
+    mUserRotationMode=USER_ROTATION_FREE mUserRotation=ROTATION_0 mCameraRotationMode=0 mAllowAllRotations=unknown
+    mDemoHdmiRotation=ROTATION_90 mDemoHdmiRotationLock=false mUndockedHdmiRotation=-1
+    mLidOpenRotation=-1
+    mFixedToUserRotation=true
+
+
+  WindowInsetsStateController
+    InsetsState
+      mDisplayFrame=Rect(0, 0 - 528, 692)
+      mDisplayCutout=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]} cutoutPathParserInfo={CutoutPathParserInfo{displayWidth=0 displayHeight=0 physicalDisplayWidth=0 physicalDisplayHeight=0 density={0.0} cutoutSpec={} rotation={0} scale={0.0} physicalPixelDisplaySizeRatio={0.0}}} sideOverrides=null}
+      mRoundedCorners=RoundedCorners{[RoundedCorner{position=TopLeft, radius=0, center=Point(0, 0)}, RoundedCorner{position=TopRight, radius=0, center=Point(0, 0)}, RoundedCorner{position=BottomRight, radius=0, center=Point(0, 0)}, RoundedCorner{position=BottomLeft, radius=0, center=Point(0, 0)}]}
+      mRoundedCornerFrame=Rect(0, 0 - 0, 0)
+      mPrivacyIndicatorBounds=PrivacyIndicatorBounds {static bounds=null rotation=0}
+      mDisplayShape=DisplayShape{ spec=574402651 displayWidth=528 displayHeight=692 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}
+        InsetsSource id=3 type=ime frame=[0,0][0,0] visible=false flags= sideHint=NONE boundingRects=null
+    Control map:
+      none    InsetsSourceProviders:
+      ImeInsetsSourceProvider
+        mSource=InsetsSource id=3 type=ime frame=[0,0][0,0] visible=false flags= sideHint=NONE boundingRects=null
+        mSourceFrame=Rect(0, 0 - 0, 0)
+        mInsetsHint=Insets{left=0, top=0, right=0, bottom=0} stale
+        mIsLeashReadyForDispatching=false mHasPendingPosition=false
+        mImeShowing=false        showImePostLayout not scheduled, mImeRequester=null
+
+  InsetsPolicy
+    status: WINDOW_STATE_HIDDEN
+    nav: WINDOW_STATE_SHOWING
+
+  KeyguardController:
+    mKeyguardShowing=false
+    mAodShowing=false
+    mKeyguardGoingAway=false
+   KeyguardShowing=false AodShowing=false KeyguardGoingAway=false DismissalRequested=false  Occluded=false DismissingKeyguardActivity=null TurnScreenOnActivity=null at display=0
+   KeyguardShowing=false AodShowing=false KeyguardGoingAway=false DismissalRequested=false  Occluded=false DismissingKeyguardActivity=null TurnScreenOnActivity=null at display=2
+   KeyguardShowing=false AodShowing=false KeyguardGoingAway=false DismissalRequested=false  Occluded=false DismissingKeyguardActivity=null TurnScreenOnActivity=null at display=3
+   KeyguardShowing=false AodShowing=false KeyguardGoingAway=false DismissalRequested=false  Occluded=false DismissingKeyguardActivity=null TurnScreenOnActivity=null at display=9
+    mDismissalRequested=false
+
+  LockTaskController:
+    mLockTaskModeState=NONE
+    mLockTaskModeTasks=
+    mLockTaskPackages (userId:packages)=
+
+  mCurTaskIdForUser={0=1, 10=1000052}
+  mUserRootTaskInFront={0=1000043, 10=1}
+  mVisibilityTransactionDepth=0
+  isHomeRecentsComponent=true
+  mNoHistoryActivities=[]
+
+  TaskOrganizerController:
+      android.window.ITaskOrganizer$Stub$Proxy@91d1633 uid=10225 (active):
+        (fullscreen) Task{6feeadc #1 type=home isResizeable=true minWidth=-1 minHeight=-1}
+        (fullscreen) Task{6db2ae9 #1000002 type=standard A=1000:com.android.car.cluster.osdouble isResizeable=true minWidth=-1 minHeight=-1}
+        (fullscreen) Task{fe0566c #1000043 type=standard A=10171:com.android.car.cluster.home isResizeable=true minWidth=-1 minHeight=-1}
+        (multi-window) Task{3a72e61 #1000046 type=standard A=1010189:com.android.car.mapsplaceholder isResizeable=true minWidth=-1 minHeight=-1}
+        (fullscreen) Task{225d267 #1000048 type=standard A=1010251:com.example.automediaplayer isResizeable=true minWidth=-1 minHeight=-1}
+        (fullscreen) Task{4b53100 #1000052 type=standard A=1010251:com.example.automediaplayer.passenger isResizeable=true minWidth=-1 minHeight=-1}
+
+  VisibleActivityProcess:[ ProcessRecord{dfa385f 9466:com.android.car.cluster.home/u0a171} ProcessRecord{5839299 10896:com.example.automediaplayer/u10a251} ProcessRecord{b6c70a 1087:com.android.car.cluster.osdouble/1000}]
+  NumNonAppVisibleWindowUidMap:[ 1010170:1 10225:3 1000:1]
+  SleepTokens={}

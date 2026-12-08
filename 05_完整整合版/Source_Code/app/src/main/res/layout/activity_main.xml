@@ -1,0 +1,33 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/background" android:padding="20dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="64dp" android:gravity="center_vertical">
+        <TextView android:id="@+id/screenTitle" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="LOCAL MUSIC  /  主驾屏" android:textColor="@color/accent" android:textSize="22sp" android:textStyle="bold" />
+        <Button android:id="@+id/scan" android:layout_width="120dp" android:layout_height="60dp" android:text="重新扫描" android:textSize="18sp" />
+        <Button android:id="@+id/passenger" android:layout_width="120dp" android:layout_height="60dp" android:text="副驾屏" android:textSize="18sp" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal" android:baselineAligned="false">
+        <ScrollView android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="6" android:fillViewport="true" android:paddingEnd="24dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center_horizontal">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                    <ImageView android:id="@+id/cover" android:layout_width="128dp" android:layout_height="128dp" android:src="@drawable/ic_music" android:scaleType="centerCrop" android:contentDescription="当前歌曲专辑封面" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="20dp" android:orientation="vertical">
+                        <TextView android:id="@+id/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="选择一首音乐" android:textSize="48sp" android:textStyle="bold" android:textColor="@color/text_primary" android:maxLines="1" android:ellipsize="end" />
+                        <TextView android:id="@+id/artist" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="本地音源 · 随行相伴" android:textSize="20sp" android:textColor="@color/text_secondary" android:maxLines="2" android:ellipsize="end" />
+                    </LinearLayout>
+                </LinearLayout>
+                <SeekBar android:id="@+id/progress" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="12dp" android:contentDescription="拖动调节播放进度" />
+                <TextView android:id="@+id/time" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="00:00  /  00:00" android:textSize="18sp" android:textColor="@color/text_secondary" android:gravity="center" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="88dp" android:layout_marginTop="12dp" android:gravity="center">
+                    <ImageButton android:id="@+id/previous" android:layout_width="80dp" android:layout_height="80dp" android:src="@android:drawable/ic_media_previous" android:contentDescription="上一首" android:backgroundTint="@color/surface" />
+                    <ImageButton android:id="@+id/play" android:layout_width="88dp" android:layout_height="88dp" android:layout_marginHorizontal="20dp" android:src="@android:drawable/ic_media_play" android:contentDescription="播放" android:backgroundTint="@color/accent" />
+                    <ImageButton android:id="@+id/next" android:layout_width="80dp" android:layout_height="80dp" android:src="@android:drawable/ic_media_next" android:contentDescription="下一首" android:backgroundTint="@color/surface" />
+                    <Button android:id="@+id/mode" android:layout_width="140dp" android:layout_height="80dp" android:layout_marginStart="16dp" android:text="顺序播放" android:textSize="20sp" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="4" android:orientation="vertical">
+            <TextView android:id="@+id/libraryTitle" android:layout_width="match_parent" android:layout_height="48dp" android:gravity="center_vertical" android:text="音乐库" android:textColor="@color/text_primary" android:textSize="24sp" android:textStyle="bold" />
+            <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingBottom="16dp" android:text="正在连接播放服务" android:textColor="@color/text_secondary" android:textSize="16sp" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@+id/list" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:clipToPadding="false" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

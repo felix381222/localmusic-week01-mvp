@@ -1,0 +1,286 @@
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:dataBindingMergeDependencyArtifactsDebug UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:processDebugNavigationResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:dataBindingGenBaseClassesDebug UP-TO-DATE
+> Task :app:generateDebugBuildConfig UP-TO-DATE
+> Task :app:generateDebugRFile UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:compileDebugNavigationResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileDebugUnitTest UP-TO-DATE
+> Task :scenario:preBuild UP-TO-DATE
+> Task :scenario:preDebugBuild UP-TO-DATE
+> Task :scenario:generateDebugResources UP-TO-DATE
+> Task :scenario:packageDebugResources UP-TO-DATE
+> Task :scenario:processDebugNavigationResources UP-TO-DATE
+> Task :scenario:parseDebugLocalResources UP-TO-DATE
+> Task :scenario:generateDebugRFile UP-TO-DATE
+> Task :scenario:compileDebugKotlin UP-TO-DATE
+> Task :scenario:javaPreCompileDebug UP-TO-DATE
+> Task :scenario:compileDebugJavaWithJavac NO-SOURCE
+> Task :scenario:checkDebugAarMetadata UP-TO-DATE
+> Task :scenario:mapDebugSourceSetPaths UP-TO-DATE
+> Task :scenario:compileDebugNavigationResources UP-TO-DATE
+> Task :scenario:mergeDebugResources UP-TO-DATE
+> Task :scenario:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :scenario:extractDeepLinksDebug UP-TO-DATE
+> Task :scenario:processDebugMainManifest UP-TO-DATE
+> Task :scenario:processDebugManifest UP-TO-DATE
+> Task :scenario:processDebugManifestForPackage UP-TO-DATE
+> Task :scenario:processDebugResources UP-TO-DATE
+> Task :scenario:bundleDebugClassesToRuntimeJar UP-TO-DATE
+> Task :scenario:bundleDebugClassesToCompileJar UP-TO-DATE
+> Task :scenario:preDebugUnitTestBuild UP-TO-DATE
+> Task :scenario:compileDebugUnitTestKotlin NO-SOURCE
+> Task :scenario:javaPreCompileDebugUnitTest UP-TO-DATE
+> Task :scenario:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :scenario:processDebugJavaRes UP-TO-DATE
+> Task :scenario:processDebugUnitTestJavaRes NO-SOURCE
+> Task :scenario:testDebugUnitTest NO-SOURCE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets UP-TO-DATE
+> Task :app:compressDebugAssets UP-TO-DATE
+> Task :app:generateDebugGlobalSynthetics UP-TO-DATE
+> Task :app:checkDebugDuplicateClasses UP-TO-DATE
+> Task :app:desugarDebugFileDependencies UP-TO-DATE
+> Task :app:mergeExtDexDebug UP-TO-DATE
+> Task :app:mergeLibDexDebug UP-TO-DATE
+> Task :app:mergeDebugJniLibFolders UP-TO-DATE
+> Task :app:mergeDebugNativeLibs NO-SOURCE
+> Task :app:stripDebugDebugSymbols NO-SOURCE
+> Task :app:validateSigningDebug UP-TO-DATE
+> Task :app:writeDebugAppMetadata UP-TO-DATE
+> Task :app:writeDebugSigningConfigVersions UP-TO-DATE
+> Task :scenario:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :scenario:generateDebugAssets UP-TO-DATE
+> Task :scenario:mergeDebugAssets UP-TO-DATE
+> Task :scenario:compressDebugAssets UP-TO-DATE
+> Task :scenario:generateDebugGlobalSynthetics UP-TO-DATE
+> Task :scenario:mergeDebugJavaResource UP-TO-DATE
+> Task :scenario:checkDebugDuplicateClasses UP-TO-DATE
+> Task :scenario:desugarDebugFileDependencies UP-TO-DATE
+> Task :scenario:mergeExtDexDebug UP-TO-DATE
+> Task :scenario:mergeLibDexDebug UP-TO-DATE
+> Task :scenario:dexBuilderDebug UP-TO-DATE
+> Task :scenario:mergeProjectDexDebug UP-TO-DATE
+> Task :scenario:mergeDebugJniLibFolders UP-TO-DATE
+> Task :scenario:mergeDebugNativeLibs NO-SOURCE
+> Task :scenario:stripDebugDebugSymbols NO-SOURCE
+> Task :scenario:validateSigningDebug UP-TO-DATE
+> Task :scenario:writeDebugAppMetadata UP-TO-DATE
+> Task :scenario:writeDebugSigningConfigVersions UP-TO-DATE
+> Task :scenario:packageDebug UP-TO-DATE
+> Task :scenario:createDebugApkListingFileRedirect UP-TO-DATE
+> Task :scenario:assembleDebug UP-TO-DATE
+> Task :app:preReleaseBuild UP-TO-DATE
+> Task :app:mergeReleaseJniLibFolders UP-TO-DATE
+> Task :app:mergeReleaseNativeLibs NO-SOURCE
+> Task :app:stripReleaseDebugSymbols NO-SOURCE
+> Task :app:extractReleaseNativeSymbolTables NO-SOURCE
+> Task :app:mergeReleaseNativeDebugMetadata NO-SOURCE
+> Task :app:checkReleaseDuplicateClasses UP-TO-DATE
+> Task :app:dataBindingMergeDependencyArtifactsRelease UP-TO-DATE
+> Task :app:generateReleaseResources UP-TO-DATE
+> Task :app:mergeReleaseResources UP-TO-DATE
+> Task :app:packageReleaseResources UP-TO-DATE
+> Task :app:processReleaseNavigationResources UP-TO-DATE
+> Task :app:parseReleaseLocalResources UP-TO-DATE
+> Task :app:dataBindingGenBaseClassesRelease UP-TO-DATE
+> Task :app:generateReleaseBuildConfig UP-TO-DATE
+> Task :app:generateReleaseRFile UP-TO-DATE
+> Task :app:javaPreCompileRelease UP-TO-DATE
+> Task :app:checkReleaseAarMetadata UP-TO-DATE
+> Task :app:mapReleaseSourceSetPaths UP-TO-DATE
+> Task :app:compileReleaseNavigationResources UP-TO-DATE
+> Task :app:createReleaseCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksRelease UP-TO-DATE
+> Task :app:processReleaseMainManifest UP-TO-DATE
+> Task :app:processReleaseManifest UP-TO-DATE
+> Task :app:processReleaseManifestForPackage UP-TO-DATE
+> Task :app:processReleaseResources UP-TO-DATE
+> Task :app:desugarReleaseFileDependencies UP-TO-DATE
+> Task :app:mergeReleaseStartupProfile UP-TO-DATE
+> Task :app:mergeExtDexRelease UP-TO-DATE
+> Task :app:mergeReleaseArtProfile UP-TO-DATE
+> Task :app:generateReleaseAssets UP-TO-DATE
+> Task :app:mergeReleaseAssets UP-TO-DATE
+> Task :app:compressReleaseAssets UP-TO-DATE
+> Task :app:extractReleaseVersionControlInfo UP-TO-DATE
+> Task :app:extractProguardFiles UP-TO-DATE
+> Task :app:optimizeReleaseResources UP-TO-DATE
+> Task :app:collectReleaseDependencies UP-TO-DATE
+> Task :app:sdkReleaseDependencyData UP-TO-DATE
+> Task :app:validateSigningRelease UP-TO-DATE
+> Task :app:writeReleaseAppMetadata UP-TO-DATE
+> Task :app:writeReleaseSigningConfigVersions UP-TO-DATE
+> Task :scenario:preReleaseBuild UP-TO-DATE
+> Task :scenario:mergeReleaseJniLibFolders UP-TO-DATE
+> Task :scenario:mergeReleaseNativeLibs NO-SOURCE
+> Task :scenario:stripReleaseDebugSymbols NO-SOURCE
+> Task :scenario:extractReleaseNativeSymbolTables NO-SOURCE
+> Task :scenario:mergeReleaseNativeDebugMetadata NO-SOURCE
+> Task :scenario:checkReleaseDuplicateClasses UP-TO-DATE
+> Task :scenario:generateReleaseResources UP-TO-DATE
+> Task :scenario:packageReleaseResources UP-TO-DATE
+> Task :scenario:processReleaseNavigationResources UP-TO-DATE
+> Task :scenario:parseReleaseLocalResources UP-TO-DATE
+> Task :scenario:generateReleaseRFile UP-TO-DATE
+> Task :scenario:compileReleaseKotlin UP-TO-DATE
+> Task :scenario:javaPreCompileRelease UP-TO-DATE
+> Task :scenario:compileReleaseJavaWithJavac NO-SOURCE
+> Task :scenario:checkReleaseAarMetadata UP-TO-DATE
+> Task :scenario:mapReleaseSourceSetPaths UP-TO-DATE
+> Task :scenario:compileReleaseNavigationResources UP-TO-DATE
+> Task :scenario:mergeReleaseResources UP-TO-DATE
+> Task :scenario:createReleaseCompatibleScreenManifests UP-TO-DATE
+> Task :scenario:extractDeepLinksRelease UP-TO-DATE
+> Task :scenario:processReleaseMainManifest UP-TO-DATE
+> Task :scenario:processReleaseManifest UP-TO-DATE
+> Task :scenario:processReleaseManifestForPackage UP-TO-DATE
+> Task :scenario:processReleaseResources UP-TO-DATE
+> Task :scenario:dexBuilderRelease UP-TO-DATE
+> Task :scenario:desugarReleaseFileDependencies UP-TO-DATE
+> Task :scenario:mergeReleaseStartupProfile UP-TO-DATE
+> Task :scenario:mergeExtDexRelease UP-TO-DATE
+> Task :scenario:mergeDexRelease UP-TO-DATE
+> Task :scenario:mergeReleaseArtProfile UP-TO-DATE
+> Task :scenario:mergeReleaseGlobalSynthetics UP-TO-DATE
+> Task :scenario:compileReleaseArtProfile UP-TO-DATE
+> Task :scenario:generateReleaseAssets UP-TO-DATE
+> Task :scenario:mergeReleaseAssets UP-TO-DATE
+> Task :scenario:compressReleaseAssets UP-TO-DATE
+> Task :scenario:extractReleaseVersionControlInfo UP-TO-DATE
+> Task :scenario:extractProguardFiles UP-TO-DATE
+> Task :scenario:generateReleaseLintVitalReportModel UP-TO-DATE
+> Task :scenario:lintVitalAnalyzeRelease UP-TO-DATE
+> Task :scenario:lintVitalReportRelease UP-TO-DATE
+> Task :scenario:lintVitalRelease
+> Task :scenario:processReleaseJavaRes UP-TO-DATE
+> Task :scenario:mergeReleaseJavaResource UP-TO-DATE
+> Task :scenario:optimizeReleaseResources UP-TO-DATE
+> Task :scenario:collectReleaseDependencies UP-TO-DATE
+> Task :scenario:sdkReleaseDependencyData UP-TO-DATE
+> Task :scenario:writeReleaseAppMetadata UP-TO-DATE
+> Task :scenario:writeReleaseSigningConfigVersions UP-TO-DATE
+> Task :scenario:packageRelease UP-TO-DATE
+> Task :scenario:createReleaseApkListingFileRedirect UP-TO-DATE
+> Task :scenario:assembleRelease UP-TO-DATE
+> Task :app:preDebugAndroidTestBuild SKIPPED
+> Task :scenario:preDebugAndroidTestBuild SKIPPED
+> Task :scenario:generateDebugAndroidTestLintModel UP-TO-DATE
+> Task :scenario:generateDebugLintReportModel UP-TO-DATE
+> Task :scenario:generateDebugUnitTestLintModel UP-TO-DATE
+> Task :scenario:lintAnalyzeDebug UP-TO-DATE
+> Task :scenario:lintAnalyzeDebugAndroidTest UP-TO-DATE
+> Task :scenario:lintAnalyzeDebugUnitTest UP-TO-DATE
+> Task :scenario:lintReportDebug UP-TO-DATE
+> Task :scenario:lintDebug
+> Task :app:dataBindingMergeDependencyArtifactsDebugAndroidTest UP-TO-DATE
+> Task :app:generateDebugAndroidTestResources UP-TO-DATE
+> Task :app:mergeDebugAndroidTestResources UP-TO-DATE
+> Task :app:dataBindingGenBaseClassesDebugAndroidTest UP-TO-DATE
+> Task :app:mergeDebugAndroidTestManifest UP-TO-DATE
+> Task :app:processDebugAndroidTestManifest UP-TO-DATE
+> Task :app:generateDebugAndroidTestBuildConfig UP-TO-DATE
+> Task :app:packageDebugAndroidTestResources UP-TO-DATE
+> Task :app:processDebugAndroidTestNavigationResources UP-TO-DATE
+> Task :app:parseDebugAndroidTestLocalResources UP-TO-DATE
+> Task :app:generateDebugAndroidTestRFile UP-TO-DATE
+> Task :app:javaPreCompileDebugAndroidTest UP-TO-DATE
+> Task :app:generateDebugAndroidTestAssets UP-TO-DATE
+> Task :app:mergeDebugAndroidTestAssets UP-TO-DATE
+> Task :app:compressDebugAndroidTestAssets UP-TO-DATE
+> Task :app:generateDebugAndroidTestGlobalSynthetics UP-TO-DATE
+> Task :app:checkDebugAndroidTestDuplicateClasses UP-TO-DATE
+> Task :app:desugarDebugAndroidTestFileDependencies UP-TO-DATE
+> Task :app:mergeExtDexDebugAndroidTest UP-TO-DATE
+> Task :app:mergeLibDexDebugAndroidTest UP-TO-DATE
+> Task :app:checkDebugAndroidTestAarMetadata UP-TO-DATE
+> Task :app:mapDebugAndroidTestSourceSetPaths UP-TO-DATE
+> Task :app:compileDebugAndroidTestNavigationResources UP-TO-DATE
+> Task :app:processDebugAndroidTestResources UP-TO-DATE
+> Task :app:mergeDebugAndroidTestJniLibFolders UP-TO-DATE
+> Task :app:mergeDebugAndroidTestNativeLibs NO-SOURCE
+> Task :app:stripDebugAndroidTestDebugSymbols NO-SOURCE
+> Task :app:validateSigningDebugAndroidTest UP-TO-DATE
+> Task :app:writeDebugAndroidTestSigningConfigVersions UP-TO-DATE
+
+> Task :app:compileReleaseKotlin
+w: file:///D:/and/cockpit-music/LocalMusic/app/src/main/java/com/example/automediaplayer/service/MusicPlayService.kt:101:35 'static field FLAG_HANDLES_MEDIA_BUTTONS: Int' is deprecated. Deprecated in Java.
+w: file:///D:/and/cockpit-music/LocalMusic/app/src/main/java/com/example/automediaplayer/service/MusicPlayService.kt:101:78 'static field FLAG_HANDLES_TRANSPORT_CONTROLS: Int' is deprecated. Deprecated in Java.
+w: file:///D:/and/cockpit-music/LocalMusic/app/src/main/java/com/example/automediaplayer/service/MusicPlayService.kt:364:40 'constructor(p0: Int, p1: CharSequence!, p2: PendingIntent?): Notification.Action.Builder' is deprecated. Deprecated in Java.
+
+> Task :app:compileDebugKotlin
+w: file:///D:/and/cockpit-music/LocalMusic/app/src/main/java/com/example/automediaplayer/service/MusicPlayService.kt:101:35 'static field FLAG_HANDLES_MEDIA_BUTTONS: Int' is deprecated. Deprecated in Java.
+w: file:///D:/and/cockpit-music/LocalMusic/app/src/main/java/com/example/automediaplayer/service/MusicPlayService.kt:101:78 'static field FLAG_HANDLES_TRANSPORT_CONTROLS: Int' is deprecated. Deprecated in Java.
+w: file:///D:/and/cockpit-music/LocalMusic/app/src/main/java/com/example/automediaplayer/service/MusicPlayService.kt:364:40 'constructor(p0: Int, p1: CharSequence!, p2: PendingIntent?): Notification.Action.Builder' is deprecated. Deprecated in Java.
+
+> Task :app:compileDebugJavaWithJavac UP-TO-DATE
+> Task :app:processDebugJavaRes UP-TO-DATE
+> Task :app:mergeDebugJavaResource UP-TO-DATE
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:dexBuilderDebug
+> Task :app:mergeProjectDexDebug
+> Task :app:compileDebugUnitTestKotlin
+> Task :app:compileReleaseJavaWithJavac UP-TO-DATE
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:processDebugUnitTestJavaRes UP-TO-DATE
+> Task :app:testDebugUnitTest
+> Task :app:dexBuilderRelease
+> Task :app:mergeReleaseGlobalSynthetics UP-TO-DATE
+> Task :app:generateReleaseLintVitalReportModel
+> Task :app:processReleaseJavaRes UP-TO-DATE
+> Task :app:mergeReleaseJavaResource UP-TO-DATE
+> Task :app:generateDebugAndroidTestLintModel
+> Task :app:generateDebugLintReportModel
+> Task :app:generateDebugUnitTestLintModel
+> Task :app:packageDebug
+> Task :app:createDebugApkListingFileRedirect UP-TO-DATE
+> Task :app:assembleDebug
+> Task :app:mergeDexRelease
+> Task :app:compileReleaseArtProfile
+> Task :app:compileDebugAndroidTestKotlin
+> Task :app:compileDebugAndroidTestJavaWithJavac UP-TO-DATE
+> Task :app:processDebugAndroidTestJavaRes UP-TO-DATE
+> Task :app:mergeDebugAndroidTestJavaResource UP-TO-DATE
+> Task :app:dexBuilderDebugAndroidTest UP-TO-DATE
+> Task :app:mergeProjectDexDebugAndroidTest UP-TO-DATE
+> Task :app:packageDebugAndroidTest UP-TO-DATE
+> Task :app:createDebugAndroidTestApkListingFileRedirect UP-TO-DATE
+> Task :app:assembleDebugAndroidTest UP-TO-DATE
+> Task :app:lintVitalAnalyzeRelease
+> Task :app:lintVitalReportRelease UP-TO-DATE
+> Task :app:lintVitalRelease
+> Task :app:lintAnalyzeDebugAndroidTest
+> Task :app:packageRelease
+> Task :app:createReleaseApkListingFileRedirect UP-TO-DATE
+> Task :app:assembleRelease
+> Task :app:lintAnalyzeDebugUnitTest
+> Task :app:lintAnalyzeDebug
+
+> Task :app:lintReportDebug
+Wrote HTML report to file:///D:/and/cockpit-music/LocalMusic/app/build/reports/lint-results-debug.html
+Wrote SARIF report to file:///D:/and/cockpit-music/LocalMusic/app/build/reports/lint-results-debug.sarif
+
+> Task :app:lintDebug
+
+[Incubating] Problems report is available at: file:///D:/and/cockpit-music/LocalMusic/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 56s
+224 actionable tasks: 27 executed, 197 up-to-date
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.6.0/userguide/configuration_cache_enabling.html

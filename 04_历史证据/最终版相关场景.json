@@ -1,0 +1,19 @@
+[
+  {
+    "id": "INT-001",
+    "name": "音乐扫描与短音频过滤",
+    "status": "PASS",
+    "actual": " 8865 I LocalMusic: saved id=1000000021 progress=58152 mode=LOOP playing=true\n11-10 15:10:30.635  8865  8865 I LocalMusic: saved id=1000000021 progress=62544 mode=LOOP playing=true\n11-10 15:10:35.666  8865  8865 I LocalMusic: saved id=1000000021 progress=67704 mode=LOOP playing=true\n11-10 15:10:40.774  8865  8865 I LocalMusic: saved id=1000000021 progress=73322 mode=LOOP playing=true\n11-10 15:10:45.858  8865  8865 I LocalMusic: saved id=1000000021 progress=4456 mode=LOOP playing=true\n11-10 15:10:50.892  8865  8865 I LocalMusic: saved id=1000000021 progress=8025 mode=LOOP playing=true\n11-10 15:10:58.344 10400 10400 I LocalMusic: 正在扫描音乐库\n11-10 15:10:58.713 10400 10400 I LocalMusic: restored id=1000000021 progress=8025 mode=LOOP\n11-10 15:10:58.713 10400 10400 I LocalMusic: 已找到 3 首本地音乐\n11-10 15:11:07.795 10590 10590 I LocalMusic: 正在扫描音乐库\n11-10 15:11:08.366 10590 10590 I LocalMusic: 正在扫描音乐库\n11-10 15:11:08.382 10590 10590 I LocalMusic: 正在扫描音乐库\n11-10 15:11:08.612 10590 10590 I LocalMusic: restored id=1000000021 progress=8025 mode=LOOP\n11-10 15:11:08.612 10590 10590 I LocalMusic: 已找到 3 首本地音乐\n11-10 15:11:09.039 10590 10590 I LocalMusic: prepare id=1000000021 title=03_Coastal_Road auto=true\n"
+  },
+  {
+    "id": "INT-002",
+    "name": "点击歌曲播放",
+    "status": "PASS",
+    "actual": {
+      "state": "PLAYING",
+      "position": 0,
+      "title": "02_City_Lights",
+      "raw": "\n    LocalMusic com.example.automediaplayer/LocalMusic/19 (userId=10)\n      ownerPid=10590, ownerUid=1010251, userId=10\n      package=com.example.automediaplayer\n      launchIntent=PendingIntent{ab89312: PendingIntentRecord{ecde09d com.example.automediaplayer startActivity (allowlist: 6416041:+30s0ms/0/NOTIFICATION_SERVICE/NotificationManagerService)}}\n      mediaButtonReceiver=null\n      active=true\n      flags=3\n      rating type=0\n      controllers: 3\n      state=PlaybackState {state=PLAYING(3), position=0, buffered position=0, speed=1.0, updated=2224781, actions=1847, custom actions=[], active item id=-1, error=null}\n      audioAttrs=AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null\n      volumeType=LOCAL, controlType=ABSOLUTE, max=0, current=0, volumeControlId=null\n      metadata: size=6, description=02_City_Lights, 未知歌手, LocalMusicTest\n      queueTitle=null, size=0\n    BluetoothMediaBrowserService com.android.bluetooth/BluetoothMediaBrowserService/2 (userId=10)\n      ownerPid=1313, ownerUid=1001002, userId=10\n      package=com.android.bluetooth\n      launchIntent=null\n      mediaButtonReceiver=null\n      active=false\n      flags=3\n      rating type=0\n      controllers: 0\n      state=PlaybackState {state=ERROR(7), position=0, buffered position=0, speed=0.0, updated=13675, actions=0, custom actions=[], active item id=-1, error=Bluetooth audio disconnected}\n      audioAttrs=AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null\n      volumeType=LOCAL, controlType=ABSOLUTE, max=0, current=0, volumeControlId=null\n      metadata: null\n      queueTitle=Now Playing, size=0\n    LOCAL_MEDIA_SESSION com.android.car.media.localmediaplayer/LOCAL_MEDIA_SESSION/16 (userId=10)\n      ownerPid=1804, ownerUid=1010174, userId=10\n      package=com.android.car.media.localmediaplayer\n      launchIntent=null\n      mediaButtonReceiver=null\n      active=false\n      flags=3\n      rating type=0\n      controllers: 1\n      state=PlaybackState {state=ERROR(7), position=0, buffered position=0, speed=0.0, updated=1980723, actions=0, custom actions=[], active item id=-1, error=Missing permission.}\n      audi"
+    }
+  }
+]
